@@ -1,47 +1,5 @@
 [
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
-    "section": "",
-    "text": "This site was authored by Sarah von Grebmer zu Wolfsthurn, Sara Middleton, Malika Ihle, and Felix Schönbrodt. Additional contributions and reviews were provided by Flavio Azevedo."
-  },
-  {
-    "objectID": "about.html#contributors",
-    "href": "about.html#contributors",
-    "title": "About",
-    "section": "",
-    "text": "This site was authored by Sarah von Grebmer zu Wolfsthurn, Sara Middleton, Malika Ihle, and Felix Schönbrodt. Additional contributions and reviews were provided by Flavio Azevedo."
-  },
-  {
-    "objectID": "about.html#licenses",
-    "href": "about.html#licenses",
-    "title": "About",
-    "section": "Licenses",
-    "text": "Licenses\nThe overall project is available under the CC BY-SA 4.0 license found at LICENSE; all code without any narrative text is also (at your option) available under the CC0 1.0 Universal license found at LICENSE-CODE.\nWhy two licenses? The CC BY-SA 4.0 license is for the content of the website, while the CC0 1.0 Universal license is for the code and configuration files. This is a common practice for websites that include code snippets and other content that may be reused in other projects, particularly because the CC BY-SA 4.0 license is not intended to be used with software."
-  },
-  {
-    "objectID": "about.html#notes",
-    "href": "about.html#notes",
-    "title": "About",
-    "section": "Notes",
-    "text": "Notes\nThis tutorial was primarily written in 2026 using Quarto. Major changes to Quarto can be found at the Quarto website for the most up-to-date information, and to confirm that our tutorial is not out-of-date."
-  },
-  {
-    "objectID": "about.html#tutorial-template-quarto-extension",
-    "href": "about.html#tutorial-template-quarto-extension",
-    "title": "About",
-    "section": "Tutorial Template Quarto Extension",
-    "text": "Tutorial Template Quarto Extension\nThis tutorial was written using the lmu-osc/tutorial-template Quarto extension (callahan2026?)."
-  },
-  {
-    "objectID": "about.html#how-to-cite",
-    "href": "about.html#how-to-cite",
-    "title": "About",
-    "section": "How to Cite",
-    "text": "How to Cite\nTo cite this tutorial, please refer to the project’s CITATION.cff file or use the BibTeX citation provided in the appendix below."
-  },
-  {
     "objectID": "footer/accessibilty.html",
     "href": "footer/accessibilty.html",
     "title": "Accessibility",
@@ -84,195 +42,138 @@
     "text": "Enforcement Procedure\nIf a request for contact remains unanswered in whole or in part within six weeks, the Landesamt für Digitalisierung, Breitband und Vermessung (Agency for Digitisation, High-Speed Internet and Surveying) will, at the request of the user, examine whether measures are necessary with regard to the monitoring of the obligated party.\n\nContact information of the agency responsible for the enforcement procedure\nLandesamt für Digitalisierung, Breitband und Vermessung Alexandrastraße 4\n80538 Munich\nPhone: +49 89 2129-1111\nFax: +49 89 2129-1113\nEmail:service@geodaten.bayern.de\nhttps://www.ldbv.bayern.de/service/kontakt/\n\n\nOther Help Services\nStudents with disabilities are supported by the Beratungsstelle für Studierende mit Behinderung und chronischer Erkrankung (Counselling Center for Students with Disabilities and Chronic Illnesses).\nThe Schwerbehindertenvertretung (Representative for Disabled Persons) (access protected on the service portal) can support employees."
   },
   {
-    "objectID": "workshop-design-workbook/index.html",
-    "href": "workshop-design-workbook/index.html",
-    "title": "Open Research Workshop Design Workbook",
+    "objectID": "footer/imprint.html",
+    "href": "footer/imprint.html",
+    "title": "Imprint and Disclaimer",
     "section": "",
-    "text": "Plan and deliver your own Open Research workshop!",
-    "crumbs": [
-      "Home",
-      "Planning and delivering your own open research teaching event!",
-      "Open Research Workshop Design Workbook"
-    ]
+    "text": "Information pursuant to § 5 Telemedia Law and § 18 Abs. 2 Medienstaatsvertrag (MStV)\nLudwig-Maximilians-Universität München is a state institution of the Free State of Bavaria and a legal entity under public law (Art. 4 (1) sentence 1 BayHIG). It is legally represented by its President, Professor Dr. med. Dr. h.c. Matthias H. Tschöp."
   },
   {
-    "objectID": "workshop-design-workbook/index.html#about-this-workbook",
-    "href": "workshop-design-workbook/index.html#about-this-workbook",
-    "title": "Open Research Workshop Design Workbook",
-    "section": "About this workbook",
-    "text": "About this workbook\n\n\n\n\n\n\nWarningCitation statement\n\n\n\n\n\nPlease cite these materials as: Middleton, S., & von Grebmer zu Wolfsthurn, S. (2026). Open Research Workshop Design Workbook [Google Document]. LMU Open Science Center and FORRT. DOI: 10.5281/zenodo.23236283\n\n\n\nWelcome! This workbook serves as a blueprint to planning your own teaching event on an Open Research topic of your choice, start-to-finish. This event could be a hands-on workshop, lecture, seminar, course, lecture series, etc. The workbook extends and complements the materials from teaching and leading in open research, it therefore builds up on the skills that you acquired and developed in previous sessions.\nThe workbook is designed to:\n\nAccompany previous sessions on teaching and leading in open research and help consolidate the contents\nSupport and structure your event planning by embedding the teaching and leadership skills acquired by completing previous sessions\nServe as a blueprint to transfer your plans to the real world and deliver the event by outlining logistical and practical considerations for your Open Science event\nProvide additional resources for you to explore before your teaching event\n\n\n\n\n\n\n\nNote\n\n\n\n\n\nThis workbook was originally developed to accompany the LMU Open Science Summer School 2026. You will therefore find occasional references to various parts of the summer school. The completion of the sections, however, remains unaffected.\n\n\n\n\nWho is this workbook for?\nAspiring open research instructors and self-learners planning on teaching about Open Research topics with familiarity about open research challenges, issues and tools.\n\n\nPrerequisites\n\n\n\n\nPrerequisite\nDescription\nWhere to find it\n\n\n\n\nFamiliarity with Open Research concepts and practices\nExamples: Replication crisis, open access, R, version control, preregistration, etc.\nClick here to get familiar with Open Research first\n\n\nDidactic principles\nA firm grasp on didactic tools for teaching\nClick here to get familiar with didactic principles\n\n\nConcept planning\nFamiliarity with techniques to plan, design and structure an Open Research event\nClick here to get familiar with planning and Open Reserch event principles\n\n\nCreating positive learning environments\nFamiliarity with tools to create a supportive learning environment\nClick here to get familiar with how to create a positive learning environment\n\n\nActivation methods\nFamiliarity with tools to actively engage your learners\nClick here to get familiar with activation methods\n\n\nLeadership skills\nFamiliarity with leadership values, challenges and strategies in leading in open research\nClick here to get familiar with leadership skills",
-    "crumbs": [
-      "Home",
-      "Planning and delivering your own open research teaching event!",
-      "Open Research Workshop Design Workbook"
-    ]
+    "objectID": "footer/imprint.html#address",
+    "href": "footer/imprint.html#address",
+    "title": "Imprint and Disclaimer",
+    "section": "Address",
+    "text": "Address\nLudwig-Maximilians-Universität München\nGeschwister-Scholl-Platz 1\n80539 Munich\nPhone: +49 (0) 89 / 2180-0\nWeb presence: https://www.lmu.de/de/index.html\nContact: poststelle@verwaltung.uni-muenchen.de\nAddition contact information"
   },
   {
-    "objectID": "workshop-design-workbook/index.html#how-to-use-this-workbook",
-    "href": "workshop-design-workbook/index.html#how-to-use-this-workbook",
-    "title": "Open Research Workshop Design Workbook",
-    "section": "How to use this workbook",
-    "text": "How to use this workbook\n\nDownloading the workbook\nYou can access the template for the workbook here. This is a view-only Google Document, with a navigation menu on the left side. Download the workbook as an editable file to your own machine or drive (File &gt; Download &gt; Microsoft Word .docx &gt; Save).\n\n View Workbook Template \n\n\n\n\n\n\n\nImportant\n\n\n\n\n\nThis is a template document. Do not make changes directly in the original document, only in your downloaded copy.\n\n\n\n\n\nUsing the workbook\nAfter downloading the workbook, you can proceed as follows:\n\nComplete section by section: Work in chronological order and collect your thoughts on different practical, didactic and leadership elements of designing the event. Each section provides guiding questions to help you formulate your ideas and provides you with prompts and text boxes to add your thoughts.\nWrite down your concrete ideas whenever you see this ✍️ sign and fill in as much as you can\nGoing back and forth between section: It is normal that there will be aspects of the event that, at this moment in time, you are unable to answer. This is totally fine, come back to it later when you have acquired new skills and a better idea for a specific element.\nCreate your own Blueprint for your teaching event: At the end, the idea is for you to generate a complete Blueprint (Section 9) for your open research event to use as a basis for the real-world delivery.\n\n\n\nSupport\nFor any questions or improvement suggestions, please get in touch with the OSC coordinator, Malika Ihle.",
-    "crumbs": [
-      "Home",
-      "Planning and delivering your own open research teaching event!",
-      "Open Research Workshop Design Workbook"
-    ]
+    "objectID": "footer/imprint.html#notices-for-encrypted-communication",
+    "href": "footer/imprint.html#notices-for-encrypted-communication",
+    "title": "Imprint and Disclaimer",
+    "section": "Notices for encrypted communication",
+    "text": "Notices for encrypted communication\nIn the event that you wish to send us an encrypted message, please use the following public X509-certificate for encryption of your message."
   },
   {
-    "objectID": "workshop-design-workbook/index.html#contributors-and-licence-details",
-    "href": "workshop-design-workbook/index.html#contributors-and-licence-details",
-    "title": "Open Research Workshop Design Workbook",
-    "section": "Contributors and licence details",
-    "text": "Contributors and licence details\nCreators: Middleton, Sara Lil ( 0000-0001-5307-8029); Von Grebmer Zu Wolfsthurn, Sarah ( 0000-0002-6413-3895)\nReviewer: Ihle, Malika ( 0000-0002-3242-5981)\n\n\n\n\n\nOpen Research Workshop Design Workbook developed by Middleton, Sara Lil and von Grebmer zu Wolfsthurn, Sarah. This work is licensed under a CC-BY-SA 4.0 Creative Commons Attribution 4.0 International SA License. It permits unrestricted re-use, distribution, and reproduction in any medium, provided the original work is properly cited. If you remix, transform, or build upon the material, you must distribute your contributions under the same license as the original.",
-    "crumbs": [
-      "Home",
-      "Planning and delivering your own open research teaching event!",
-      "Open Research Workshop Design Workbook"
-    ]
+    "objectID": "footer/imprint.html#authorized-oversight-agency",
+    "href": "footer/imprint.html#authorized-oversight-agency",
+    "title": "Imprint and Disclaimer",
+    "section": "Authorized Oversight Agency",
+    "text": "Authorized Oversight Agency\nBavarian State Ministry for Science and Art\nSalvatorstraße 2\n80333 Munich\nInternet: https://www.stmwk.bayern.de"
   },
   {
-    "objectID": "teaching-open-research/creating-learning-environment/index.html",
-    "href": "teaching-open-research/creating-learning-environment/index.html",
-    "title": "Creating a positive learning environment for Open Research teaching events",
+    "objectID": "footer/imprint.html#sales-tax-id-number-of-the-lmu",
+    "href": "footer/imprint.html#sales-tax-id-number-of-the-lmu",
+    "title": "Imprint and Disclaimer",
+    "section": "Sales Tax ID Number of the LMU",
+    "text": "Sales Tax ID Number of the LMU\nSales tax ID number pursuant to § 27 a Sales Tax Law:\nDE 811205325"
+  },
+  {
+    "objectID": "footer/imprint.html#responsible-for-content-according-to-18-para.-2-mstv",
+    "href": "footer/imprint.html#responsible-for-content-according-to-18-para.-2-mstv",
+    "title": "Imprint and Disclaimer",
+    "section": "Responsible for content according to § 18 para. 2 MStV",
+    "text": "Responsible for content according to § 18 para. 2 MStV\nLudwig-Maximilians-Universität München\nFelix Schönbrodt\nEmail: felix.schoenbrodt@psy.lmu.de"
+  },
+  {
+    "objectID": "footer/imprint.html#responsible-party-for-technical-implementation",
+    "href": "footer/imprint.html#responsible-party-for-technical-implementation",
+    "title": "Imprint and Disclaimer",
+    "section": "Responsible party for technical implementation",
+    "text": "Responsible party for technical implementation\nThe webmaster of the facility is responsible for technical implementation. Technical implementation is handled by the Content Management System Fiona by Infopark AG."
+  },
+  {
+    "objectID": "footer/imprint.html#statement-of-release",
+    "href": "footer/imprint.html#statement-of-release",
+    "title": "Imprint and Disclaimer",
+    "section": "Statement of Release",
+    "text": "Statement of Release\nThe information herein is correct to the best of our knowledge, however, error cannot be avoided with absolute certainty. Solely the specifications in the pertinent legal bases (laws, orders, statutes) are legally binding.\nWe cannot assume any liability for the particular currency, accuracy, completeness and availability of the provided information.\nWe are not liable for damages caused by the use of this internet offer. This exclusion of liability shall not apply if the regulations of § 839 BGB (liability for violation of official duty) are involved. We are not liable for any damages caused by call-up or downloading of data by damaged software or by the installation or use of software.\nThis exclusion of liability does not apply to information that falls within the scope of the Order (EU) 2016/679 of the European Parliament and of the Council dated 27 April 2016 (General Data Protection Regulation). The accuracy and currency of this information is guaranteed."
+  },
+  {
+    "objectID": "footer/imprint.html#disclaimer",
+    "href": "footer/imprint.html#disclaimer",
+    "title": "Imprint and Disclaimer",
+    "section": "Disclaimer",
+    "text": "Disclaimer\nThe information offered by the LMU contains cross-references (“links”) to other internet offers by the LMU or by external, third-parties. Basically the internet pages will open automatically in a new window.\nThrough this cross-reference, the LMU handles access for use of this content (§ 5 Telemedia Law). We are not responsible for this “foreign” content since we do not initiate the transmission of the information, have not selected the addressee of the transmitted information and also have not selected or changed the transmitted information.\nAn automatic, short-term interim saving of this “foreign information” by the LMU does not occur due to the selected call-up and linking method, so that the LMU does not thereby assume any responsibility for this foreign content.\nHowever, upon initial linking with these internet offers, the LMU has checked the foreign content to determine whether it may trigger a potential responsibility under civil or penal law. But we do not receive any automatic information about changes to the foreign internet offers and thus cannot constantly monitor their content for any changes. Therefore we also cannot assume any responsibility for them. Solely the particular merchant of the foreign internet offer is liable for illegal, erroneous or incomplete content, and in particular for damages which arise from the use or non-use of information by third parties. However, we endeavor to check the included links regularly with regard to these named criteria."
+  },
+  {
+    "objectID": "teaching-open-research/core-didactic-principles/index.html",
+    "href": "teaching-open-research/core-didactic-principles/index.html",
+    "title": "Core didactic principles for teaching Open Research",
     "section": "",
-    "text": "Build the room to grow and learn.\nClick here to see the materials in full screen",
+    "text": "Learn how to teach Open Research with impact.\nClick here to see the materials in full screen",
     "crumbs": [
       "Home",
       "Teaching Open Research",
-      "Creating a positive learning environment for Open Research teaching events"
+      "Core didactic principles for teaching Open Research"
     ]
   },
   {
-    "objectID": "teaching-open-research/creating-learning-environment/index.html#about-these-materials",
-    "href": "teaching-open-research/creating-learning-environment/index.html#about-these-materials",
-    "title": "Creating a positive learning environment for Open Research teaching events",
+    "objectID": "teaching-open-research/core-didactic-principles/index.html#about-these-materials",
+    "href": "teaching-open-research/core-didactic-principles/index.html#about-these-materials",
+    "title": "Core didactic principles for teaching Open Research",
     "section": "About these materials",
-    "text": "About these materials\n\n\n\n\n\n\nWarningCitation statement\n\n\n\n\n\nPlease cite these materials as: Von Grebmer zu Wolfsthurn, S., Middleton, S., Ihle, M., & Schönbrodt, F. (2026). Creating a positive learning environment for Open Research teaching events [Quarto slides]. LMU Open Science Center. https://lmu-osc.github.io/train-the-trainer-open-research/teaching-open-research/creating-learning-environment/\n\n\n\nWelcome! This workshop is intended to provide future open research instructors and train-the-trainers with practical skills for creating positive and inclusive learning environments when teaching open research. Through real-life examples and hands-on exercises, we will explore how instructors’ behaviors, attitudes, communication, and interaction with learners can influence motivation, engagement, and learning success. We will then discover strategies for fostering a growth mindset, active listening, using inclusive language, and taking different perspectives of your learners into account.\n\nWho are these materials for?\n\nFuture open research train-the-trainers teaching other open research instructors or educators in higher education (e.g., universities, colleges) and\nAspiring open research instructors and self-learners\n\nwith familiarity about open research challenges, issues and tools, basic didactic skills and a firm grasp on conceptualizing and designing open research teaching events.\n\n\nPrerequisites\n\n\n\n\nPrerequisite\nDescription\nLink/Where to find it\n\n\n\n\nFamiliarity with Open Science concepts and practices\nExamples: Replication crisis, open access, R, version control, preregistration, etc.\nClick here to get familiar with Open Research first\n\n\nDidactic principles\nA firm grasp on didactic tools for teaching\nClick here to get familiar with didactic principles\n\n\nConcept planning\nFamiliarity with techniques to plan, design and structure an Open Research event\nClick here to get familiar with planning and Open Reserch event principles\n\n\n\n\n\n\nLearning objectives\nAt the end of this session, you will be able to …\n\nDescribe the key elements of a positive learning environment\nCharacterize strategies for creating a positive learning environment, including the roles of verbal strategies, body language, growth mindset, interaction norms, perspective-taking, role modelling and inclusive language\nDescribe the impact of a growth mindset and interaction norms on the learning environment\nReflect which strategies for creating a positive learning environment apply in the Open Research context\n\n\n\nExport slides\nYou can export these slides as MS PowerPoint (.pptx - in progress) or pdf by clicking below. Note that basic formatting will be applied to the PowerPoint file.\n\n Download slides as PDF",
+    "text": "About these materials\n\n\n\n\n\n\nWarningCitation statement\n\n\n\n\n\nPlease cite these materials as: Von Grebmer zu Wolfsthurn, S., Middleton, S., Ihle, M., & Schönbrodt, F. (2026). Teaching open research: Core didactic principles [Quarto slides]. LMU Open Science Center. https://lmu-osc.github.io/train-the-trainer-open-research/teaching-open-research/core-didactic-principles/\n\n\n\nWelcome! This workshop is intended to provide future open research instructors and train-the-trainers with core teaching skills to deliver Open Research workshops, seminars, lectures and courses etc. through a balanced mix of theoretical elements and hands-on exercises . Whether you are new to teaching or looking to sharpen your approach, this workshop will give you theoretical and practical foundations for designing engaging and effective teaching events focused on bringing Open Research closer to your learners.\n\nWho are these materials for?\n\nFuture open research train-the-trainers teaching other open research instructors or educators in higher education (e.g., universities, colleges) and\nAspiring open research instructors and self-learners\n\nwith familiarity about open research challenges, issues and tools.\n\n\nPrerequisites\n\n\n\n\nPrerequisite\nDescription\nWhere to find this\n\n\n\n\nFamiliarity with Open Research practices\nExamples: R, Quarto, Git, GitHub, preregistration, Open Access etc.\nClick here to get familiar with Open Research first\n\n\n\n\n\n\nLearning objectives\nAt the end of this session, you will be able to …\n\nRemember basic didactic concepts as the foundation for learning success\nExplain and compare how knowledge can be organized depending on the level of expertise\nEvaluate the alignment between learning objectives, assessment types and teaching activities\nFormulate concrete learning objectives according to specific learning domains for real-world content\n\n\n\nExport slides\nYou can export these slides as MS PowerPoint (.pptx - in progress) or pdf by clicking below. Note that basic formatting will be applied to the PowerPoint file.\n\n Download slides as PDF",
     "crumbs": [
       "Home",
       "Teaching Open Research",
-      "Creating a positive learning environment for Open Research teaching events"
+      "Core didactic principles for teaching Open Research"
     ]
   },
   {
-    "objectID": "teaching-open-research/creating-learning-environment/index.html#contributors-and-licence-details",
-    "href": "teaching-open-research/creating-learning-environment/index.html#contributors-and-licence-details",
-    "title": "Creating a positive learning environment for Open Research teaching events",
+    "objectID": "teaching-open-research/core-didactic-principles/index.html#contributors-and-licence-details",
+    "href": "teaching-open-research/core-didactic-principles/index.html#contributors-and-licence-details",
+    "title": "Core didactic principles for teaching Open Research",
     "section": "Contributors and licence details",
     "text": "Contributors and licence details\nCreator: Von Grebmer zu Wolfsthurn, Sarah ( 0000-0002-6413-3895)\nReviewer: Middleton, Sara (0000-0001-5307-8029)\nReviewer: Schönbrodt, Felix ( 0000-0002-8282-3910)\nConsultant: Ihle, Malika ( 0000-0002-3242-5981)\n\n\n\n\n\nThis current work by Sarah von Grebmer zu Wolfsthurn, Sara Lil Middleton, Malika Ihle and Felix Schönbrodt is licensed under a Creative Commons Attribution 4.0 International SA License (CC-BY-SA 4.0).",
     "crumbs": [
       "Home",
       "Teaching Open Research",
-      "Creating a positive learning environment for Open Research teaching events"
+      "Core didactic principles for teaching Open Research"
     ]
   },
   {
-    "objectID": "teaching-open-research/concept-planning/index.html",
-    "href": "teaching-open-research/concept-planning/index.html",
-    "title": "Concept planning for Open Research events",
+    "objectID": "teaching-open-research/activation-methods/index.html",
+    "href": "teaching-open-research/activation-methods/index.html",
+    "title": "Activation methods",
     "section": "",
-    "text": "Plan it. Teach it.\nClick here to see the materials in full screen",
+    "text": "Get your learners to be active!\nClick here to see the materials in full screen",
     "crumbs": [
       "Home",
       "Teaching Open Research",
-      "Concept planning for Open Research events"
+      "Activation methods"
     ]
   },
   {
-    "objectID": "teaching-open-research/concept-planning/index.html#about-these-materials",
-    "href": "teaching-open-research/concept-planning/index.html#about-these-materials",
-    "title": "Concept planning for Open Research events",
+    "objectID": "teaching-open-research/activation-methods/index.html#about-these-materials",
+    "href": "teaching-open-research/activation-methods/index.html#about-these-materials",
+    "title": "Activation methods",
     "section": "About these materials",
-    "text": "About these materials\n\n\n\n\n\n\nWarningCitation statement\n\n\n\n\n\nPlease cite these materials as: Von Grebmer zu Wolfsthurn, S., Middleton, S., Ihle, M., & Schönbrodt, F. (2026). Concept planning for Open Research events [Quarto slides]. LMU Open Science Center. https://lmu-osc.github.io/train-the-trainer-open-research/teaching-open-research/concept-planning/\n\n\n\nWelcome! This workshop is intended to provide future open research instructors and train-the-trainers with practical skills for planning and organizing teaching events on Open Research topics. Through a mix of theoretical elements and hands-on exercises, we will explore practical considerations for planning an Open Research event, and discover how to effectively design and structure a teaching event so that learners have time to arrive and orient themselves, reactivate prior knowledge, get familiar and process new content and obtain feedback on their learning progress. In this, we will also learn how to boost motivation in your learners and how to provide constructive feedback.\n\nWho are these materials for?\n\nFuture open research train-the-trainers teaching other open research instructors or educators in higher education (e.g., universities, colleges) and\nAspiring open research instructors and self-learners\n\nwith familiarity about open research challenges, issues and tools and basic didactic skills.\n\n\nPrerequisites\n\n\n\n\nPrerequisite\nDescription\nLink/Where to find it\n\n\n\n\nFamiliarity with Open Science concepts and practices\nExamples: Replication crisis, open access, R, version control, preregistration, etc.\nClick here to get familiar with Open Research first\n\n\nDidactic principles\nA firm grasp on didactic tools for teaching\nClick here to get familiar with didactic principles\n\n\n\n\n\n\nLearning objectives\nAt the end of this session, you will be able to …\n\nConsider practical and logistical challenges of organizing an Open Research event\nStructure an Open Research event according to the five phases of the ARIPE+ scheme (Städeli et al. 2013) to facilitate the learning process\nApply techniques to enhance motivation in your learners\nUnderstand key elements of constructive feedback\n\n\n\nExport slides\nYou can export these slides as MS PowerPoint (.pptx - in progress) or pdf by clicking below. Note that basic formatting will be applied to the PowerPoint file.\n\n Download slides as PDF",
+    "text": "About these materials\n\n\n\n\n\n\nWarningCitation statement\n\n\n\n\n\nPlease cite these materials as: Renard, S., Von Grebmer zu Wolfsthurn, S. (2026). Beyond the lecture: activating learners in academic teaching [PowerPoint slides]. LMU PROFIL. https://lmu-osc.github.io/train-the-trainer-open-research/activation-methods\n\n\n\nWelcome! In this workshop, provide future open research instructors and train-the-trainers explore how short activation methods can support attention, engagement, and learning processes in higher education teaching and when teaching about open research. Especially in longer, input-heavy, or hybrid learning settings, small interactive interventions can help learners stay focused, cognitively engaged, and actively involved. You will experience and reflect on a range of low-threshold activation methods that can easily be integrated into different teaching formats with minimal preparation effort. The workshop combines short theoretical inputs with practical exercises, and reflection activities, enabling you to directly connect the methods to your own teaching practice in the context of open research\n\nWho are these materials for?\n\nFuture open research train-the-trainers teaching other open research instructors or educators in higher education (e.g., universities, colleges) and\nAspiring open research instructors and self-learners\n\nwith familiarity about open research challenges, issues and tools.\n\n\nPrerequisites\n\n\n\n\nPrerequisite\nDescription\nLink/Where to find it\n\n\n\n\nFamiliarity with Open Science concepts and practices\nExamples: Replication crisis, open access, R, version control, preregistration, etc.\nClick here to get familiar with Open Research first\n\n\nDidactic principles\nA firm grasp on didactic tools for teaching\nClick here to get familiar with didactic principles\n\n\nConcept planning\nFamiliarity with techniques to plan, design and structure an Open Research event\nClick here to get familiar with planning and Open Research event principles\n\n\nCreating a positive learning environment\nFamiliarity with techniques to create a productive and safe learning environment in an open research workshop context\nClick here to get familiar with this topic\n\n\n\n\n\n\nLearning objectives\nAt the end of this session, you will be able to…\n\nDescribe how instructors can design workshops to support learning\nExplain the ICAP framework (Chi, 2009)\nReflect on how different activation methods match a specific learning objective\nPractice different activation methods and reflect on their implementation into learners’ respective teaching environments\n\n\n\nExport slides\n\n Download slides as pptx \n Download slides as pdf",
     "crumbs": [
       "Home",
       "Teaching Open Research",
-      "Concept planning for Open Research events"
+      "Activation methods"
     ]
   },
   {
-    "objectID": "teaching-open-research/concept-planning/index.html#contributors-and-licence-details",
-    "href": "teaching-open-research/concept-planning/index.html#contributors-and-licence-details",
-    "title": "Concept planning for Open Research events",
+    "objectID": "teaching-open-research/activation-methods/index.html#contributors-and-licence-details",
+    "href": "teaching-open-research/activation-methods/index.html#contributors-and-licence-details",
+    "title": "Activation methods",
     "section": "Contributors and licence details",
-    "text": "Contributors and licence details\nCreator: Von Grebmer zu Wolfsthurn, Sarah ( 0000-0002-6413-3895)\nReviewer: Middleton, Sara (0000-0001-5307-8029)\nReviewer: Schönbrodt, Felix ( 0000-0002-8282-3910)\nConsultant: Ihle, Malika ( 0000-0002-3242-5981)\n\n\n\n\n\nThis current work by Sarah von Grebmer zu Wolfsthurn, Sara Lil Middleton, Malika Ihle and Felix Schönbrodt is licensed under a Creative Commons Attribution 4.0 International SA License (CC-BY-SA 4.0).",
+    "text": "Contributors and licence details\nCreator: Renard, Sophie, LMU Profl\nReviewer: Von Grebmer zu Wolfsthurn, Sarah ( 0000-0002-6413-3895)\n\n\n\n\n\nThis current work by Sophie Renard and Sarah von Grebmer zu Wolfsthurn is licensed under a Creative Commons Attribution 4.0 International SA License (CC-BY-SA 4.0 ). It permits unrestricted re-use, distribution, and reproduction in any medium, provided the original work is properly cited. If you remix, transform, or build upon the material, you must distribute your contributions under the same license as the original.",
     "crumbs": [
       "Home",
       "Teaching Open Research",
-      "Concept planning for Open Research events"
-    ]
-  },
-  {
-    "objectID": "leadership-open-research/citation-politics/index.html",
-    "href": "leadership-open-research/citation-politics/index.html",
-    "title": "Citation politics",
-    "section": "",
-    "text": "Who gets cited, who gets overlooked, and what we can do about it.\nClick here to see the materials in full screen",
-    "crumbs": [
-      "Home",
-      "Leadership in Open Research",
-      "Citation politics"
-    ]
-  },
-  {
-    "objectID": "leadership-open-research/citation-politics/index.html#about-these-materials",
-    "href": "leadership-open-research/citation-politics/index.html#about-these-materials",
-    "title": "Citation politics",
-    "section": "About these materials",
-    "text": "About these materials\n\n\n\n\n\n\nWarningCitation statement\n\n\n\n\n\nPlease cite these materials as: Middleton, S., Von Grebmer zu Wolfsthurn, S., & Azevedo, F. (2026). Citation politics [Quarto slides]. LMU Open Science Center. https://lmu-osc.github.io/train-the-trainer-open-research/leadership-open-research/citation-politics/\n\n\n\nWelcome! This workshop aims to examine the concept of citational politics, its links to knowledge production and dissemination and learn to use some tools and practices for more conscientious citations. Across different sections, we will think about the what and the why of citations and when to use them, examine the mechanisms and consequences of citational inequities and learn how to conduct a citational self-audit, before wrapping up with a summary exercise. This workshop draws inspiration from Sauvé et al. (2025) paper on citational politics.\n\nWho are these materials for?\n\nFuture open research train-the-trainers teaching other open research instructors or educators in higher education (e.g., universities, colleges) and\nAspiring open research instructors and self-learners\n\nwith familiarity about open research challenges, issues and tools.\n\n\nPrerequisites\nYou will need access to a piece of your own work (a report, essay, journal article, blog post, presentation) containing a bibliography with 10 or more references, preferably in .bib or .txt file format (this is needed for the GBAT assessment).\n\n\nLearning objectives\n\nRecognize the social and political context of citations\nExplain why citational practices are not neutral\nIdentify and describe some of the mechanisms and effects of citational inequities\nGive examples of how consequences of citational disparities impact individuals and the research ecosystem\nRecognize the main stages of research from ideas to producing a report, essay, journal article\nClassify which citational tools and practices can be used during each of the four major research stages: planning, project, paper and publication\nAssess the gender diversity of a bibliography from your own work\nSummarize the key terms relating to citational politics (citations, citational politics, citational cliques)\nExplain how to conduct a self-audit of your citation practices\n\n\n\nExport slides\nYou can export these slides as MS PowerPoint (.pptx - in progress) or pdf by clicking below. Note that basic formatting will be applied to the PowerPoint file.\n\n Download slides as PDF",
-    "crumbs": [
-      "Home",
-      "Leadership in Open Research",
-      "Citation politics"
-    ]
-  },
-  {
-    "objectID": "leadership-open-research/citation-politics/index.html#contributors-and-licence-details",
-    "href": "leadership-open-research/citation-politics/index.html#contributors-and-licence-details",
-    "title": "Citation politics",
-    "section": "Contributors and licence details",
-    "text": "Contributors and licence details\nCreator: Middleton, Sara (0000-0001-5307-8029)\nReviewer: Von Grebmer zu Wolfsthurn, Sarah ( 0000-0002-6413-3895)\nConsultant: Azevedo, Flavio ( 0000-0001-9000-8513)\n\n\n\n\n\nThis current work by Sara Lil Middleton, Sarah von Grebmer zu Wolfsthurn, and Flavio Azevedo is licensed under a Creative Commons Attribution 4.0 International SA License (CC-BY-SA 4.0).",
-    "crumbs": [
-      "Home",
-      "Leadership in Open Research",
-      "Citation politics"
-    ]
-  },
-  {
-    "objectID": "leadership-open-research/challenges-leadership/index.html",
-    "href": "leadership-open-research/challenges-leadership/index.html",
-    "title": "Challenges in leadership",
-    "section": "",
-    "text": "Please note, this page is work in progress.",
-    "crumbs": [
-      "Home",
-      "Leadership in Open Research",
-      "Challenges in leadership"
-    ]
-  },
-  {
-    "objectID": "leadership-open-research/challenges-leadership/index.html#about-these-materials",
-    "href": "leadership-open-research/challenges-leadership/index.html#about-these-materials",
-    "title": "Challenges in leadership",
-    "section": "About these materials",
-    "text": "About these materials\n\n\n\n\n\n\nWarningCitation statement\n\n\n\n\n\nPlease cite these materials as: Middleton, S., Verheyen, S., & Von Grebmer Zu Wolfsthurn, S. (2026). Challenges in leadership [Quarto slides]. LMU Open Science Center. https://lmu-osc.github.io/train-the-trainer-open-research/leadership-open-research/challenges-leadership/\n\n\n\nWelcome! These materials are intended to provide future open research instructors and train-the-trainers with the awareness of the variety of challenges in adopting Open Research practices. Open Research as a movement is growing. Awareness of open research principles and practices is uneven across teams, disciplines and institutions which can bring about challenges for leaders. These materials cover some of the reasons behind challenges and provide practical support for leaders to recognize where their sphere of influence lies through a challenge mapping exercise.\n\nWho are these materials for?\n\nFuture open research train-the-trainers teaching other open research instructors or educators in higher education (e.g., universities, colleges) and\nAspiring open research instructors and self-learners\n\nwith familiarity about open research challenges, issues and tools, as well as a strong familiarity with leadership roles and skills.\n\n\nPrerequisites\n\n\n\n\nPrerequisite\nDescription\nWhere to find this\n\n\n\n\nBasic familiarity with Open Science practices\nExamples: R, Quarto, Git, GitHub, preregistration, Open Access etc.\nClick here to get familiar with Open Science first\n\n\nFoundational understanding of leadership roles and key skills\nLeadership in Open Science: Skills, values and culture\nClick here to get familiar with leadership in Open Science first\n\n\n\n\n\n\nLearning objectives\nAt the end of this session, you will be able to …\n\nIdentify challenges in adopting Open Science practices and examine reasons behind them to raise awareness of possible barriers you and others may encounter\nDistinguish between challenges according to whether they occur at individual, interpersonal, institutional or systemic levels to practice a key problem-solving leadership skill\n\n\n\nExport slides\nYou can export these slides as MS PowerPoint (.pptx - in progress) or pdf by clicking below. Note that basic formatting will be applied to the PowerPoint file.\n\n Download slides as PDF \n\n Download slides as PPTX",
-    "crumbs": [
-      "Home",
-      "Leadership in Open Research",
-      "Challenges in leadership"
-    ]
-  },
-  {
-    "objectID": "leadership-open-research/challenges-leadership/index.html#contributors-and-licence-details",
-    "href": "leadership-open-research/challenges-leadership/index.html#contributors-and-licence-details",
-    "title": "Challenges in leadership",
-    "section": "Contributors and licence details",
-    "text": "Contributors and licence details\nCreator: Middleton, Sara Lil ( 0000-0001-5307-8029)\nReviewer: Verheyen, Steven ( 0000-0002-6778-6744), Von Grebmer zu Wolfsthurn, Sarah ( 0000-0002-6413-3895)\nAcknowledgements: Richard Dushime Mudahera, Brian Nosek\n\n\n\n\n\nThis current work by Sara Lil Middleton, Steven Verheyen and Sarah von Grebmer zu Wolfsthurn is licensed under a Creative Commons Attribution 4.0 International SA License (CC-BY-SA 4.0).",
-    "crumbs": [
-      "Home",
-      "Leadership in Open Research",
-      "Challenges in leadership"
+      "Activation methods"
     ]
   },
   {
@@ -612,247 +513,6 @@
     "text": "Features supported in html but not in pptx\n(continued)\n\nRotated images or text\nSpeech bubbles and callout shapes\nBubble-style layouts\nDecorative shapes using CSS\nEmbedded fonts and icon libraries\nInteractive quizzes or logic"
   },
   {
-    "objectID": "LICENSE-CODE.html",
-    "href": "LICENSE-CODE.html",
-    "title": "",
-    "section": "",
-    "text": "Code\n\n\n\n\n\n\nCreative Commons Zero v1.0 Universal\nCREATIVE COMMONS CORPORATION IS NOT A LAW FIRM AND DOES NOT PROVIDE LEGAL SERVICES. DISTRIBUTION OF THIS DOCUMENT DOES NOT CREATE AN ATTORNEY-CLIENT RELATIONSHIP. CREATIVE COMMONS PROVIDES THIS INFORMATION ON AN “AS-IS” BASIS. CREATIVE COMMONS MAKES NO WARRANTIES REGARDING THE USE OF THIS DOCUMENT OR THE INFORMATION OR WORKS PROVIDED HEREUNDER, AND DISCLAIMS LIABILITY FOR DAMAGES RESULTING FROM THE USE OF THIS DOCUMENT OR THE INFORMATION OR WORKS PROVIDED HEREUNDER.\n\nStatement of Purpose\nThe laws of most jurisdictions throughout the world automatically confer exclusive Copyright and Related Rights (defined below) upon the creator and subsequent owner(s) (each and all, an “owner”) of an original work of authorship and/or a database (each, a “Work”).\nCertain owners wish to permanently relinquish those rights to a Work for the purpose of contributing to a commons of creative, cultural and scientific works (“Commons”) that the public can reliably and without fear of later claims of infringement build upon, modify, incorporate in other works, reuse and redistribute as freely as possible in any form whatsoever and for any purposes, including without limitation commercial purposes. These owners may contribute to the Commons to promote the ideal of a free culture and the further production of creative, cultural and scientific works, or to gain reputation or greater distribution for their Work in part through the use and efforts of others.\nFor these and/or other purposes and motivations, and without any expectation of additional consideration or compensation, the person associating CC0 with a Work (the “Affirmer”), to the extent that he or she is an owner of Copyright and Related Rights in the Work, voluntarily elects to apply CC0 to the Work and publicly distribute the Work under its terms, with knowledge of his or her Copyright and Related Rights in the Work and the meaning and intended legal effect of CC0 on those rights.\n\nCopyright and Related Rights. A Work made available under CC0 may be protected by copyright and related or neighboring rights (“Copyright and Related Rights”). Copyright and Related Rights include, but are not limited to, the following:\n\nthe right to reproduce, adapt, distribute, perform, display, communicate, and translate a Work;\nmoral rights retained by the original author(s) and/or performer(s);\npublicity and privacy rights pertaining to a person’s image or likeness depicted in a Work;\nrights protecting against unfair competition in regards to a Work, subject to the limitations in paragraph 4(a), below;\nrights protecting the extraction, dissemination, use and reuse of data in a Work;\ndatabase rights (such as those arising under Directive 96/9/EC of the European Parliament and of the Council of 11 March 1996 on the legal protection of databases, and under any national implementation thereof, including any amended or successor version of such directive); and\nother similar, equivalent or corresponding rights throughout the world based on applicable law or treaty, and any national implementations thereof.\n\nWaiver. To the greatest extent permitted by, but not in contravention of, applicable law, Affirmer hereby overtly, fully, permanently, irrevocably and unconditionally waives, abandons, and surrenders all of Affirmer’s Copyright and Related Rights and associated claims and causes of action, whether now known or unknown (including existing as well as future claims and causes of action), in the Work (i) in all territories worldwide, (ii) for the maximum duration provided by applicable law or treaty (including future time extensions), (iii) in any current or future medium and for any number of copies, and (iv) for any purpose whatsoever, including without limitation commercial, advertising or promotional purposes (the “Waiver”). Affirmer makes the Waiver for the benefit of each member of the public at large and to the detriment of Affirmer’s heirs and successors, fully intending that such Waiver shall not be subject to revocation, rescission, cancellation, termination, or any other legal or equitable action to disrupt the quiet enjoyment of the Work by the public as contemplated by Affirmer’s express Statement of Purpose.\nPublic License Fallback. Should any part of the Waiver for any reason be judged legally invalid or ineffective under applicable law, then the Waiver shall be preserved to the maximum extent permitted taking into account Affirmer’s express Statement of Purpose. In addition, to the extent the Waiver is so judged Affirmer hereby grants to each affected person a royalty-free, non transferable, non sublicensable, non exclusive, irrevocable and unconditional license to exercise Affirmer’s Copyright and Related Rights in the Work (i) in all territories worldwide, (ii) for the maximum duration provided by applicable law or treaty (including future time extensions), (iii) in any current or future medium and for any number of copies, and (iv) for any purpose whatsoever, including without limitation commercial, advertising or promotional purposes (the “License”). The License shall be deemed effective as of the date CC0 was applied by Affirmer to the Work. Should any part of the License for any reason be judged legally invalid or ineffective under applicable law, such partial invalidity or ineffectiveness shall not invalidate the remainder of the License, and in such case Affirmer hereby affirms that he or she will not (i) exercise any of his or her remaining Copyright and Related Rights in the Work or (ii) assert any associated claims and causes of action with respect to the Work, in either case contrary to Affirmer’s express Statement of Purpose.\nLimitations and Disclaimers.\n\nNo trademark or patent rights held by Affirmer are waived, abandoned, surrendered, licensed or otherwise affected by this document.\nAffirmer offers the Work as-is and makes no representations or warranties of any kind concerning the Work, express, implied, statutory or otherwise, including without limitation warranties of title, merchantability, fitness for a particular purpose, non infringement, or the absence of latent or other defects, accuracy, or the present or absence of errors, whether or not discoverable, all to the greatest extent permissible under applicable law.\nAffirmer disclaims responsibility for clearing rights of other persons that may apply to the Work or any use thereof, including without limitation any person’s Copyright and Related Rights in the Work. Further, Affirmer disclaims responsibility for obtaining any necessary consents, permissions or other rights required for any use of the Work.\nAffirmer understands and acknowledges that Creative Commons is not a party to this document and has no duty or obligation with respect to this CC0 or use of the Work.\n\n\n\n\n\n\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "help.html",
-    "href": "help.html",
-    "title": "Help and troubleshooting",
-    "section": "",
-    "text": "If you get stuck, remember to read the pre-requisites section for each module and submodule. This may give you an important hint of content that may be critical to the current submodule. If you are encountering a bug, please open an issue on GitHub describing which materials you were using and what went wrong."
-  },
-  {
-    "objectID": "help.html#i-am-stuck---what-do-i-do",
-    "href": "help.html#i-am-stuck---what-do-i-do",
-    "title": "Help and troubleshooting",
-    "section": "",
-    "text": "If you get stuck, remember to read the pre-requisites section for each module and submodule. This may give you an important hint of content that may be critical to the current submodule. If you are encountering a bug, please open an issue on GitHub describing which materials you were using and what went wrong."
-  },
-  {
-    "objectID": "help.html#faq",
-    "href": "help.html#faq",
-    "title": "Help and troubleshooting",
-    "section": "FAQ",
-    "text": "FAQ\nSee the Frequently asked questions on the overview page for answers about prerequisites, prior open research familiarity, and using the materials outside LMU Munich."
-  },
-  {
-    "objectID": "help.html#contact",
-    "href": "help.html#contact",
-    "title": "Help and troubleshooting",
-    "section": "Contact",
-    "text": "Contact\nFor any other questions, ideas, feedback or suggestions, please contact the program coordinator, Sarah von Grebmer (LMU Open Science Center)."
-  },
-  {
-    "objectID": "template-folder/example-topic/index.html",
-    "href": "template-folder/example-topic/index.html",
-    "title": "FOR CONTENT CREATORS ONLY: Introduction to Topic",
-    "section": "",
-    "text": "WarningCopy this template - do not edit directly\n\n\n\n\n\nThis is a template landing page with an example slide deck embedded within. Create your own folder and copy these materials (index file, slides qmd, images and assets folders) - do not edit the template directly. Get inspiration from other landing pages and completed slide decks. Delete this call-out box when the materials are final.\nClick here to see the materials in full screen",
-    "crumbs": [
-      "Home",
-      "Template folder for material creators",
-      "FOR CONTENT CREATORS ONLY: Introduction to Topic"
-    ]
-  },
-  {
-    "objectID": "template-folder/example-topic/index.html#about-these-materials",
-    "href": "template-folder/example-topic/index.html#about-these-materials",
-    "title": "FOR CONTENT CREATORS ONLY: Introduction to Topic",
-    "section": "About these materials",
-    "text": "About these materials\n\n\n\n\n\n\nWarningCitation statement\n\n\n\n\n\nPlease cite these materials as: Name, E., Name, M., Name, F., & Name, S. (2026). Title of Slidedeck [Quarto slides]. LMU Open Science Center. https://lmu-osc.github.io/teaching-material-for-novices/open-research-tools/topic\n\n\n\n[Example text for Quarto] Welcome! This workshop is intended to introduce Quarto, an open-source publishing system that allows users to combine text, code, and other outputs to create reproducible reports, presentations, and websites. Learners will experience the basic workflow of creating and editing Quarto documents, rendering them into different formats, and using Quarto within an R-based research workflow. Learners will focus on practicing different Quarto elements to structure documents, include analysis results, and control the appearance of their outputs. In addition, the session demonstrates how to add citations and automatically generate a bibliography using Zotero. Through this guided, hands-on tutorial, learners will create their own Quarto document, render it into a finished output, and learn how to publish and share their work online using GitHub Pages.\n\nWho are these materials for?\n\nFuture open research train-the-trainers teaching other open research instructors or educators in higher education (e.g., universities, colleges) and\nAspiring open research instructors and self-learners\n\nwith familiarity about open research challenges, issues and tools.\n\n\nPrerequisites\n\n\n\n\nPrerequisite\nDescription\nWhere to find it\n\n\n\n\nR and RStudio installed\nLatest versions of both R and RStudio\nDownload RStudio\n\n\nBasic R skills\nIntroduction to R - Part I\nAccess here\n\n\nZotero\nReference Management Tool\nDownload Link\n\n\n\n\n\n\nLearning objectives\nAt the end of this session, you will be able to …\n\nCreate, edit, and render Quarto documents\nUse key Quarto features like code chunks, YAML headers, citations, and output formatting\nInsert citations and generate a bibliography with Zotero directly into the Quarto document\nPublish and share your work using GitHub Pages",
-    "crumbs": [
-      "Home",
-      "Template folder for material creators",
-      "FOR CONTENT CREATORS ONLY: Introduction to Topic"
-    ]
-  },
-  {
-    "objectID": "template-folder/example-topic/index.html#download-materials",
-    "href": "template-folder/example-topic/index.html#download-materials",
-    "title": "FOR CONTENT CREATORS ONLY: Introduction to Topic",
-    "section": "Download materials",
-    "text": "Download materials\n\nExport slides\nYou can export these slides as MS PowerPoint (.pptx - in progress) or pdf by clicking below. Note that basic formatting will be applied to the PowerPoint file.\n\n Download slides as PDF \n\n\nSupplementary files\n\n Download the example cheatsheet",
-    "crumbs": [
-      "Home",
-      "Template folder for material creators",
-      "FOR CONTENT CREATORS ONLY: Introduction to Topic"
-    ]
-  },
-  {
-    "objectID": "template-folder/example-topic/index.html#contributors-and-licence-details",
-    "href": "template-folder/example-topic/index.html#contributors-and-licence-details",
-    "title": "FOR CONTENT CREATORS ONLY: Introduction to Topic",
-    "section": "Contributors and licence details",
-    "text": "Contributors and licence details\nCreator: Von Grebmer Zu Wolfsthurn, Sarah ( 0000-0002-6413-3895)\nReviewer: Ihle, Malika ( 0000-0002-3242-5981)\nConsultant: Schönbrodt, Felix (0000-0002-8282-3910)\n\n\n\n\n\nThis work was originally created by FirstName Name under a CC-BY-SA 4.0 Creative Commons Attribution 4.0 SA International License. It was subsequently adapted by FirstName Name. This current work by FirstName Name and FirstName Name is licensed under a CC-BY-SA 4.0 Creative Commons Attribution 4.0 International SA License. Code snippets are dedicated to the public domain and are licensed under a Creative Commons Universal License (CC0 1.0).",
-    "crumbs": [
-      "Home",
-      "Template folder for material creators",
-      "FOR CONTENT CREATORS ONLY: Introduction to Topic"
-    ]
-  },
-  {
-    "objectID": "LICENSE.html",
-    "href": "LICENSE.html",
-    "title": "",
-    "section": "",
-    "text": "Code"
-  },
-  {
-    "objectID": "LICENSE.html#creative-commons-attribution-sharealike-4.0-international-public-license",
-    "href": "LICENSE.html#creative-commons-attribution-sharealike-4.0-international-public-license",
-    "title": "",
-    "section": "Creative Commons Attribution-ShareAlike 4.0 International Public License",
-    "text": "Creative Commons Attribution-ShareAlike 4.0 International Public License\nBy exercising the Licensed Rights (defined below), You accept and agree to be bound by the terms and conditions of this Creative Commons Attribution-ShareAlike 4.0 International Public License (“Public License”). To the extent this Public License may be interpreted as a contract, You are granted the Licensed Rights in consideration of Your acceptance of these terms and conditions, and the Licensor grants You such rights in consideration of benefits the Licensor receives from making the Licensed Material available under these terms and conditions.\n\nSection 1 – Definitions.\n\nAdapted Material means material subject to Copyright and Similar Rights that is derived from or based upon the Licensed Material and in which the Licensed Material is translated, altered, arranged, transformed, or otherwise modified in a manner requiring permission under the Copyright and Similar Rights held by the Licensor. For purposes of this Public License, where the Licensed Material is a musical work, performance, or sound recording, Adapted Material is always produced where the Licensed Material is synched in timed relation with a moving image.\nAdapter’s License means the license You apply to Your Copyright and Similar Rights in Your contributions to Adapted Material in accordance with the terms and conditions of this Public License.\nBY-SA Compatible License means a license listed at creativecommons.org/compatiblelicenses, approved by Creative Commons as essentially the equivalent of this Public License.\nCopyright and Similar Rights means copyright and/or similar rights closely related to copyright including, without limitation, performance, broadcast, sound recording, and Sui Generis Database Rights, without regard to how the rights are labeled or categorized. For purposes of this Public License, the rights specified in Section 2(b)(1)-(2) are not Copyright and Similar Rights.\nEffective Technological Measures means those measures that, in the absence of proper authority, may not be circumvented under laws fulfilling obligations under Article 11 of the WIPO Copyright Treaty adopted on December 20, 1996, and/or similar international agreements.\nExceptions and Limitations means fair use, fair dealing, and/or any other exception or limitation to Copyright and Similar Rights that applies to Your use of the Licensed Material.\nLicense Elements means the license attributes listed in the name of a Creative Commons Public License. The License Elements of this Public License are Attribution and ShareAlike.\nLicensed Material means the artistic or literary work, database, or other material to which the Licensor applied this Public License.\nLicensed Rights means the rights granted to You subject to the terms and conditions of this Public License, which are limited to all Copyright and Similar Rights that apply to Your use of the Licensed Material and that the Licensor has authority to license.\nLicensor means the individual(s) or entity(ies) granting rights under this Public License.\nShare means to provide material to the public by any means or process that requires permission under the Licensed Rights, such as reproduction, public display, public performance, distribution, dissemination, communication, or importation, and to make material available to the public including in ways that members of the public may access the material from a place and at a time individually chosen by them.\nSui Generis Database Rights means rights other than copyright resulting from Directive 96/9/EC of the European Parliament and of the Council of 11 March 1996 on the legal protection of databases, as amended and/or succeeded, as well as other essentially equivalent rights anywhere in the world.\nYou means the individual or entity exercising the Licensed Rights under this Public License. Your has a corresponding meaning.\n\n\n\nSection 2 – Scope.\n\nLicense grant.\n\nSubject to the terms and conditions of this Public License, the Licensor hereby grants You a worldwide, royalty-free, non-sublicensable, non-exclusive, irrevocable license to exercise the Licensed Rights in the Licensed Material to:\nA. reproduce and Share the Licensed Material, in whole or in part; and\nB. produce, reproduce, and Share Adapted Material.\nExceptions and Limitations. For the avoidance of doubt, where Exceptions and Limitations apply to Your use, this Public License does not apply, and You do not need to comply with its terms and conditions.\nTerm. The term of this Public License is specified in Section 6(a).\nMedia and formats; technical modifications allowed. The Licensor authorizes You to exercise the Licensed Rights in all media and formats whether now known or hereafter created, and to make technical modifications necessary to do so. The Licensor waives and/or agrees not to assert any right or authority to forbid You from making technical modifications necessary to exercise the Licensed Rights, including technical modifications necessary to circumvent Effective Technological Measures. For purposes of this Public License, simply making modifications authorized by this Section 2(a)(4) never produces Adapted Material.\nDownstream recipients.\nA. Offer from the Licensor – Licensed Material. Every recipient of the Licensed Material automatically receives an offer from the Licensor to exercise the Licensed Rights under the terms and conditions of this Public License.\nB. Additional offer from the Licensor – Adapted Material. Every recipient of Adapted Material from You automatically receives an offer from the Licensor to exercise the Licensed Rights in the Adapted Material under the conditions of the Adapter’s License You apply.\nC. No downstream restrictions. You may not offer or impose any additional or different terms or conditions on, or apply any Effective Technological Measures to, the Licensed Material if doing so restricts exercise of the Licensed Rights by any recipient of the Licensed Material.\nNo endorsement. Nothing in this Public License constitutes or may be construed as permission to assert or imply that You are, or that Your use of the Licensed Material is, connected with, or sponsored, endorsed, or granted official status by, the Licensor or others designated to receive attribution as provided in Section 3(a)(1)(A)(i).\n\nOther rights.\n\nMoral rights, such as the right of integrity, are not licensed under this Public License, nor are publicity, privacy, and/or other similar personality rights; however, to the extent possible, the Licensor waives and/or agrees not to assert any such rights held by the Licensor to the limited extent necessary to allow You to exercise the Licensed Rights, but not otherwise.\nPatent and trademark rights are not licensed under this Public License.\nTo the extent possible, the Licensor waives any right to collect royalties from You for the exercise of the Licensed Rights, whether directly or through a collecting society under any voluntary or waivable statutory or compulsory licensing scheme. In all other cases the Licensor expressly reserves any right to collect such royalties.\n\n\n\n\nSection 3 – License Conditions.\nYour exercise of the Licensed Rights is expressly made subject to the following conditions.\n\nAttribution.\n\nIf You Share the Licensed Material (including in modified form), You must:\nA. retain the following if it is supplied by the Licensor with the Licensed Material:\n\nidentification of the creator(s) of the Licensed Material and any others designated to receive attribution, in any reasonable manner requested by the Licensor (including by pseudonym if designated);\na copyright notice;\na notice that refers to this Public License;\na notice that refers to the disclaimer of warranties;\na URI or hyperlink to the Licensed Material to the extent reasonably practicable;\n\nB. indicate if You modified the Licensed Material and retain an indication of any previous modifications; and\nC. indicate the Licensed Material is licensed under this Public License, and include the text of, or the URI or hyperlink to, this Public License.\nYou may satisfy the conditions in Section 3(a)(1) in any reasonable manner based on the medium, means, and context in which You Share the Licensed Material. For example, it may be reasonable to satisfy the conditions by providing a URI or hyperlink to a resource that includes the required information.\nIf requested by the Licensor, You must remove any of the information required by Section 3(a)(1)(A) to the extent reasonably practicable.\n\nShareAlike.\n\nIn addition to the conditions in Section 3(a), if You Share Adapted Material You produce, the following conditions also apply.\n\nThe Adapter’s License You apply must be a Creative Commons license with the same License Elements, this version or later, or a BY-SA Compatible License.\nYou must include the text of, or the URI or hyperlink to, the Adapter’s License You apply. You may satisfy this condition in any reasonable manner based on the medium, means, and context in which You Share Adapted Material.\nYou may not offer or impose any additional or different terms or conditions on, or apply any Effective Technological Measures to, Adapted Material that restrict exercise of the rights granted under the Adapter’s License You apply.\n\n\n\nSection 4 – Sui Generis Database Rights.\nWhere the Licensed Rights include Sui Generis Database Rights that apply to Your use of the Licensed Material:\n\nfor the avoidance of doubt, Section 2(a)(1) grants You the right to extract, reuse, reproduce, and Share all or a substantial portion of the contents of the database;\nif You include all or a substantial portion of the database contents in a database in which You have Sui Generis Database Rights, then the database in which You have Sui Generis Database Rights (but not its individual contents) is Adapted Material, including for purposes of Section 3(b); and\nYou must comply with the conditions in Section 3(a) if You Share all or a substantial portion of the contents of the database.\n\nFor the avoidance of doubt, this Section 4 supplements and does not replace Your obligations under this Public License where the Licensed Rights include other Copyright and Similar Rights.\n\n\nSection 5 – Disclaimer of Warranties and Limitation of Liability.\n\nUnless otherwise separately undertaken by the Licensor, to the extent possible, the Licensor offers the Licensed Material as-is and as-available, and makes no representations or warranties of any kind concerning the Licensed Material, whether express, implied, statutory, or other. This includes, without limitation, warranties of title, merchantability, fitness for a particular purpose, non-infringement, absence of latent or other defects, accuracy, or the presence or absence of errors, whether or not known or discoverable. Where disclaimers of warranties are not allowed in full or in part, this disclaimer may not apply to You.\nTo the extent possible, in no event will the Licensor be liable to You on any legal theory (including, without limitation, negligence) or otherwise for any direct, special, indirect, incidental, consequential, punitive, exemplary, or other losses, costs, expenses, or damages arising out of this Public License or use of the Licensed Material, even if the Licensor has been advised of the possibility of such losses, costs, expenses, or damages. Where a limitation of liability is not allowed in full or in part, this limitation may not apply to You.\nThe disclaimer of warranties and limitation of liability provided above shall be interpreted in a manner that, to the extent possible, most closely approximates an absolute disclaimer and waiver of all liability.\n\n\n\nSection 6 – Term and Termination.\n\nThis Public License applies for the term of the Copyright and Similar Rights licensed here. However, if You fail to comply with this Public License, then Your rights under this Public License terminate automatically.\nWhere Your right to use the Licensed Material has terminated under Section 6(a), it reinstates:\n\nautomatically as of the date the violation is cured, provided it is cured within 30 days of Your discovery of the violation; or\nupon express reinstatement by the Licensor.\n\nFor the avoidance of doubt, this Section 6(b) does not affect any right the Licensor may have to seek remedies for Your violations of this Public License.\nFor the avoidance of doubt, the Licensor may also offer the Licensed Material under separate terms or conditions or stop distributing the Licensed Material at any time; however, doing so will not terminate this Public License.\nSections 1, 5, 6, 7, and 8 survive termination of this Public License.\n\n\n\nSection 7 – Other Terms and Conditions.\n\nThe Licensor shall not be bound by any additional or different terms or conditions communicated by You unless expressly agreed.\nAny arrangements, understandings, or agreements regarding the Licensed Material not stated herein are separate from and independent of the terms and conditions of this Public License.\n\n\n\nSection 8 – Interpretation.\n\nFor the avoidance of doubt, this Public License does not, and shall not be interpreted to, reduce, limit, restrict, or impose conditions on any use of the Licensed Material that could lawfully be made without permission under this Public License.\nTo the extent possible, if any provision of this Public License is deemed unenforceable, it shall be automatically reformed to the minimum extent necessary to make it enforceable. If the provision cannot be reformed, it shall be severed from this Public License without affecting the enforceability of the remaining terms and conditions.\nNo term or condition of this Public License will be waived and no failure to comply consented to unless expressly agreed to by the Licensor.\nNothing in this Public License constitutes or may be interpreted as a limitation upon, or waiver of, any privileges and immunities that apply to the Licensor or You, including from the legal processes of any jurisdiction or authority.\n\n\nCreative Commons is not a party to its public licenses. Notwithstanding, Creative Commons may elect to apply one of its public licenses to material it publishes and in those instances will be considered the “Licensor.” The text of the Creative Commons public licenses is dedicated to the public domain under the CC0 Public Domain Dedication. Except for the limited purpose of indicating that material is shared under a Creative Commons public license or as otherwise permitted by the Creative Commons policies published at creativecommons.org/policies, Creative Commons does not authorize the use of the trademark “Creative Commons” or any other trademark or logo of Creative Commons without its prior written consent including, without limitation, in connection with any unauthorized modifications to any of its public licenses or any other arrangements, understandings, or agreements concerning use of licensed material. For the avoidance of doubt, this paragraph does not form part of the public licenses.\nCreative Commons may be contacted at creativecommons.org."
-  },
-  {
-    "objectID": "leadership-open-research/strategies-leadership/index.html",
-    "href": "leadership-open-research/strategies-leadership/index.html",
-    "title": "Strategies in leadership",
-    "section": "",
-    "text": "Please note, this page is work in progress.",
-    "crumbs": [
-      "Home",
-      "Leadership in Open Research",
-      "Strategies in leadership"
-    ]
-  },
-  {
-    "objectID": "leadership-open-research/strategies-leadership/index.html#about-these-materials",
-    "href": "leadership-open-research/strategies-leadership/index.html#about-these-materials",
-    "title": "Strategies in leadership",
-    "section": "About these materials",
-    "text": "About these materials\n\n\n\n\n\n\nWarningCitation statement\n\n\n\n\n\nPlease cite these materials as: Middleton, S., Verheyen, S., & Von Grebmer Zu Wolfsthurn, S. (2026). Strategies in leadership [Quarto slides]. LMU Open Science Center. https://lmu-osc.github.io/train-the-trainer-open-research/leadership-open-research/strategies-leadership/\n\n\n\nWelcome! These materials focus on how to take action and address challenges within Open Research. Awareness of our own spheres of influence is an important step towards positive change. These materials put into practice the skills learned about effective leadership using case studies that featuring challenges such as doing a preregistration and navigating large-scale collaborations. Equipped with a diverse set of strategies, Open Research leaders can then more confidently apply them to own research and teaching contexts.\nThe case study series on leadership in Open Research is co-developed by the LMU Open Science Center and the Framework for Open and Reproducible Research Training (FORRT).\nCase studies:\n\n\n\n\nCase study\nKey themes\nWhere to find this\n\n\n\n\nContributorship under tension\nAuthorship decision making, CRediT (Contributor Roles Taxonomy), power dynamics\nclick here to access\n\n\nPaulo’s preregistration problem\nPreregistration, supervisor-student relationship, self-advocacy\nclick here to access\n\n\nAlex’s open code dilemma\nGenerative AI, reproducible code\nclick here to access\n\n\nFinn’s struggle to choose a method(ology)\nQualitative research methods, academic rigor\nclick here to access\n\n\nListening beyond the protocol: Roya’s experience with cultural ways of knowing\nQualitative research methods, research ethics\nclick here to access\n\n\n\n\n\nWho are these materials for?\n\nFuture open research train-the-trainers teaching other open research instructors or educators in higher education (e.g., universities, colleges) and\nAspiring open research instructors and self-learners\n\nwith familiarity about open research challenges, issues and tools, as well as a strong familiarity with leadership roles and skills and CRediT roles.\n\n\nPrerequisites\n\n\n\n\nPrerequisite\nDescription\nWhere to find this\n\n\n\n\nBasic familiarity with Open Science practices\nExamples: R, Quarto, Git, GitHub, preregistration, Open Access etc.\nClick here to get familiar with Open Science first\n\n\nFoundational understanding of leadership roles and key skills\nLeadership in Open Science: Skills, values and culture\nClick here to get familiar with leadership in Open Science first\n\n\nKnowledge of CRediT roles\nCRediT - Contributor Roles Taxonomy\nClick here to get familiar with CRediT roles first)\n\n\n\n\n\n\nLearning objectives\nAt the end of this session, you will be able to …\n\nExamine approaches to addressing challenges in Open Science from multiple perspectives to increase breadth of knowledge.\nDiscuss and propose actionable and equitable strategies to address challenges in Open Science as a way to relate to own leadership contexts and build up collective problem-solving skills.\n\n\n\nExport slides\nYou can export these slides as MS PowerPoint (.pptx - in progress) or pdf by clicking below. Note that basic formatting will be applied to the PowerPoint file.\n\n Download slides as PDF \n\n Download slides as .PPTX",
-    "crumbs": [
-      "Home",
-      "Leadership in Open Research",
-      "Strategies in leadership"
-    ]
-  },
-  {
-    "objectID": "leadership-open-research/strategies-leadership/index.html#contributors-and-licence-details",
-    "href": "leadership-open-research/strategies-leadership/index.html#contributors-and-licence-details",
-    "title": "Strategies in leadership",
-    "section": "Contributors and licence details",
-    "text": "Contributors and licence details\nCreator: Middleton, Sara Lil ( 0000-0001-5307-8029)\nReviewer: Verheyen, Steven ( 0000-0002-6778-6744), Von Grebmer zu Wolfsthurn, Sarah ( 0000-0002-6413-3895)\nCase study developers: Mathy, Adrian ( 0000-0001-5307-8029) Plank, Irene Sophia ( 0000-0001-5307-8029) Daniel, Adira ( 0000-0001-5307-8029) Columbus, Alyssa ( 0000-0001-5307-8029)\nAcknowledgements: Flavio Azevedo, Malika Ihle, Max Wan, Sarah Sauve, Hu Chuan-Peng, Richard Telford\n\n\n\n\n\nThis current work by Sara Lil Middleton, Steven Verheyen and Sarah von Grebmer zu Wolfsthurn is licensed under a Creative Commons Attribution 4.0 International SA License (CC-BY-SA 4.0).",
-    "crumbs": [
-      "Home",
-      "Leadership in Open Research",
-      "Strategies in leadership"
-    ]
-  },
-  {
-    "objectID": "leadership-open-research/leadership-skills-culture/index.html",
-    "href": "leadership-open-research/leadership-skills-culture/index.html",
-    "title": "Leadership in Open Research: Skills, values and culture",
-    "section": "",
-    "text": "Please note, this page is work in progress.",
-    "crumbs": [
-      "Home",
-      "Leadership in Open Research",
-      "Leadership in Open Research: Skills, values and culture"
-    ]
-  },
-  {
-    "objectID": "leadership-open-research/leadership-skills-culture/index.html#about-these-materials",
-    "href": "leadership-open-research/leadership-skills-culture/index.html#about-these-materials",
-    "title": "Leadership in Open Research: Skills, values and culture",
-    "section": "About these materials",
-    "text": "About these materials\n\n\n\n\n\n\nWarningCitation statement\n\n\n\n\n\nPlease cite these materials as: Middleton, S., Azevedo, F., Verheyen, S., & Von Grebmer Zu Wolfsthurn, S. (2026). Leadership in Open Research: Skills, values and culture [Quarto slides]. LMU Open Science Center. https://lmu-osc.github.io/train-the-trainer-open-research/leadership-open-research/leadership-skills-culture/\n\n\n\nWelcome! These materials are intended to provide future open research instructors and train-the-trainers with the knowledge and skills to be effective leaders in their own contexts. These materials examine the key leadership skills and explore how values shape styles of leadership, influence research and learning culture and ways of working. These materials link to a case study of Open Science leadership at the Framework for Open and Reproducible Research Training (FORRT). Click here to access the materials.\n\nWho are these materials for?\n\nFuture open research train-the-trainers teaching other open research instructors or educators in higher education (e.g., universities, colleges) and\nAspiring open research instructors and self-learners\n\nwith familiarity about open research challenges, issues and tools.\n\n\nPrerequisites\n\n\n\n\nPrerequisite\nDescription\nWhere to find this\n\n\n\n\nBasic familiarity with Open Science practices\nExamples: R, Quarto, Git, GitHub, preregistration, Open Access etc.\nClick here to get familiar with Open Science first\n\n\n\n\n\n\nLearning objectives\nAt the end of this session, you will be able to …\n\nIdentify and describe key effective leadership qualities to build on existing knowledge and experiences\nIdentify own leadership values which you can adopt in your leadership contexts\nRecognize where values of effective leadership and Open Science overlap to strengthen your capacity as leaders in Open Science\nExamine how social context influences leadership and open research culture\n\n\n\nExport slides\nYou can export these slides as MS PowerPoint or pdf by clicking below. Note that basic formatting will be applied to the PowerPoint file.\n\n Download slides as PDF \n\n Download slides as .PPTX \n\n\nAdditional materials\nLeadership in Open Science summary figure: https://zenodo.org/records/22655511",
-    "crumbs": [
-      "Home",
-      "Leadership in Open Research",
-      "Leadership in Open Research: Skills, values and culture"
-    ]
-  },
-  {
-    "objectID": "leadership-open-research/leadership-skills-culture/index.html#contributors-and-licence-details",
-    "href": "leadership-open-research/leadership-skills-culture/index.html#contributors-and-licence-details",
-    "title": "Leadership in Open Research: Skills, values and culture",
-    "section": "Contributors and licence details",
-    "text": "Contributors and licence details\nCreator: Middleton, Sara Lil ( 0000-0001-5307-8029), Azevedo, Flavio ( 0000-0001-9000-8513)\nReviewer: Verheyen, Steven ( 0000-0002-6778-6744), Von Grebmer Zu Wolfsthurn, Sarah ( 0000-0002-6413-3895)\nAcknowledgements: Elisabeth Bik, Fotis Mystakopoulos, Beth Montague-Hellen\n\n\n\n\n\nThis current work by Sara Lil Middleton, Flavio Azevedo, Steven Verheyen and Sarah von Grebmer zu Wolfsthurn is licensed under a Creative Commons Attribution 4.0 International SA License (CC-BY-SA 4.0).",
-    "crumbs": [
-      "Home",
-      "Leadership in Open Research",
-      "Leadership in Open Research: Skills, values and culture"
-    ]
-  },
-  {
-    "objectID": "teaching-open-research/activation-methods/index.html",
-    "href": "teaching-open-research/activation-methods/index.html",
-    "title": "Activation methods",
-    "section": "",
-    "text": "Get your learners to be active!\nClick here to see the materials in full screen",
-    "crumbs": [
-      "Home",
-      "Teaching Open Research",
-      "Activation methods"
-    ]
-  },
-  {
-    "objectID": "teaching-open-research/activation-methods/index.html#about-these-materials",
-    "href": "teaching-open-research/activation-methods/index.html#about-these-materials",
-    "title": "Activation methods",
-    "section": "About these materials",
-    "text": "About these materials\n\n\n\n\n\n\nWarningCitation statement\n\n\n\n\n\nPlease cite these materials as: Renard, S., Von Grebmer zu Wolfsthurn, S. (2026). Beyond the lecture: activating learners in academic teaching [PowerPoint slides]. LMU PROFIL. https://lmu-osc.github.io/train-the-trainer-open-research/activation-methods\n\n\n\nWelcome! In this workshop, provide future open research instructors and train-the-trainers explore how short activation methods can support attention, engagement, and learning processes in higher education teaching and when teaching about open research. Especially in longer, input-heavy, or hybrid learning settings, small interactive interventions can help learners stay focused, cognitively engaged, and actively involved. You will experience and reflect on a range of low-threshold activation methods that can easily be integrated into different teaching formats with minimal preparation effort. The workshop combines short theoretical inputs with practical exercises, and reflection activities, enabling you to directly connect the methods to your own teaching practice in the context of open research\n\nWho are these materials for?\n\nFuture open research train-the-trainers teaching other open research instructors or educators in higher education (e.g., universities, colleges) and\nAspiring open research instructors and self-learners\n\nwith familiarity about open research challenges, issues and tools.\n\n\nPrerequisites\n\n\n\n\nPrerequisite\nDescription\nLink/Where to find it\n\n\n\n\nFamiliarity with Open Science concepts and practices\nExamples: Replication crisis, open access, R, version control, preregistration, etc.\nClick here to get familiar with Open Research first\n\n\nDidactic principles\nA firm grasp on didactic tools for teaching\nClick here to get familiar with didactic principles\n\n\nConcept planning\nFamiliarity with techniques to plan, design and structure an Open Research event\nClick here to get familiar with planning and Open Research event principles\n\n\nCreating a positive learning environment\nFamiliarity with techniques to create a productive and safe learning environment in an open research workshop context\nClick here to get familiar with this topic\n\n\n\n\n\n\nLearning objectives\nAt the end of this session, you will be able to…\n\nDescribe how instructors can design workshops to support learning\nExplain the ICAP framework (Chi, 2009)\nReflect on how different activation methods match a specific learning objective\nPractice different activation methods and reflect on their implementation into learners’ respective teaching environments\n\n\n\nExport slides\n\n Download slides as pptx \n Download slides as pdf",
-    "crumbs": [
-      "Home",
-      "Teaching Open Research",
-      "Activation methods"
-    ]
-  },
-  {
-    "objectID": "teaching-open-research/activation-methods/index.html#contributors-and-licence-details",
-    "href": "teaching-open-research/activation-methods/index.html#contributors-and-licence-details",
-    "title": "Activation methods",
-    "section": "Contributors and licence details",
-    "text": "Contributors and licence details\nCreator: Renard, Sophie, LMU Profl\nReviewer: Von Grebmer zu Wolfsthurn, Sarah ( 0000-0002-6413-3895)\n\n\n\n\n\nThis current work by Sophie Renard and Sarah von Grebmer zu Wolfsthurn is licensed under a Creative Commons Attribution 4.0 International SA License (CC-BY-SA 4.0 ). It permits unrestricted re-use, distribution, and reproduction in any medium, provided the original work is properly cited. If you remix, transform, or build upon the material, you must distribute your contributions under the same license as the original.",
-    "crumbs": [
-      "Home",
-      "Teaching Open Research",
-      "Activation methods"
-    ]
-  },
-  {
-    "objectID": "teaching-open-research/core-didactic-principles/index.html",
-    "href": "teaching-open-research/core-didactic-principles/index.html",
-    "title": "Core didactic principles for teaching Open Research",
-    "section": "",
-    "text": "Learn how to teach Open Research with impact.\nClick here to see the materials in full screen",
-    "crumbs": [
-      "Home",
-      "Teaching Open Research",
-      "Core didactic principles for teaching Open Research"
-    ]
-  },
-  {
-    "objectID": "teaching-open-research/core-didactic-principles/index.html#about-these-materials",
-    "href": "teaching-open-research/core-didactic-principles/index.html#about-these-materials",
-    "title": "Core didactic principles for teaching Open Research",
-    "section": "About these materials",
-    "text": "About these materials\n\n\n\n\n\n\nWarningCitation statement\n\n\n\n\n\nPlease cite these materials as: Von Grebmer zu Wolfsthurn, S., Middleton, S., Ihle, M., & Schönbrodt, F. (2026). Teaching open research: Core didactic principles [Quarto slides]. LMU Open Science Center. https://lmu-osc.github.io/train-the-trainer-open-research/teaching-open-research/core-didactic-principles/\n\n\n\nWelcome! This workshop is intended to provide future open research instructors and train-the-trainers with core teaching skills to deliver Open Research workshops, seminars, lectures and courses etc. through a balanced mix of theoretical elements and hands-on exercises . Whether you are new to teaching or looking to sharpen your approach, this workshop will give you theoretical and practical foundations for designing engaging and effective teaching events focused on bringing Open Research closer to your learners.\n\nWho are these materials for?\n\nFuture open research train-the-trainers teaching other open research instructors or educators in higher education (e.g., universities, colleges) and\nAspiring open research instructors and self-learners\n\nwith familiarity about open research challenges, issues and tools.\n\n\nPrerequisites\n\n\n\n\nPrerequisite\nDescription\nWhere to find this\n\n\n\n\nFamiliarity with Open Research practices\nExamples: R, Quarto, Git, GitHub, preregistration, Open Access etc.\nClick here to get familiar with Open Research first\n\n\n\n\n\n\nLearning objectives\nAt the end of this session, you will be able to …\n\nRemember basic didactic concepts as the foundation for learning success\nExplain and compare how knowledge can be organized depending on the level of expertise\nEvaluate the alignment between learning objectives, assessment types and teaching activities\nFormulate concrete learning objectives according to specific learning domains for real-world content\n\n\n\nExport slides\nYou can export these slides as MS PowerPoint (.pptx - in progress) or pdf by clicking below. Note that basic formatting will be applied to the PowerPoint file.\n\n Download slides as PDF",
-    "crumbs": [
-      "Home",
-      "Teaching Open Research",
-      "Core didactic principles for teaching Open Research"
-    ]
-  },
-  {
-    "objectID": "teaching-open-research/core-didactic-principles/index.html#contributors-and-licence-details",
-    "href": "teaching-open-research/core-didactic-principles/index.html#contributors-and-licence-details",
-    "title": "Core didactic principles for teaching Open Research",
-    "section": "Contributors and licence details",
-    "text": "Contributors and licence details\nCreator: Von Grebmer zu Wolfsthurn, Sarah ( 0000-0002-6413-3895)\nReviewer: Middleton, Sara (0000-0001-5307-8029)\nReviewer: Schönbrodt, Felix ( 0000-0002-8282-3910)\nConsultant: Ihle, Malika ( 0000-0002-3242-5981)\n\n\n\n\n\nThis current work by Sarah von Grebmer zu Wolfsthurn, Sara Lil Middleton, Malika Ihle and Felix Schönbrodt is licensed under a Creative Commons Attribution 4.0 International SA License (CC-BY-SA 4.0).",
-    "crumbs": [
-      "Home",
-      "Teaching Open Research",
-      "Core didactic principles for teaching Open Research"
-    ]
-  },
-  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Teaching and leading in Open Research",
@@ -930,6 +590,409 @@
     ]
   },
   {
+    "objectID": "leadership-open-research/citation-politics/index.html",
+    "href": "leadership-open-research/citation-politics/index.html",
+    "title": "Citation politics",
+    "section": "",
+    "text": "Who gets cited, who gets overlooked, and what we can do about it.\nClick here to see the materials in full screen",
+    "crumbs": [
+      "Home",
+      "Leadership in Open Research",
+      "Citation politics"
+    ]
+  },
+  {
+    "objectID": "leadership-open-research/citation-politics/index.html#about-these-materials",
+    "href": "leadership-open-research/citation-politics/index.html#about-these-materials",
+    "title": "Citation politics",
+    "section": "About these materials",
+    "text": "About these materials\n\n\n\n\n\n\nWarningCitation statement\n\n\n\n\n\nPlease cite these materials as: Middleton, S., Von Grebmer zu Wolfsthurn, S., & Azevedo, F. (2026). Citation politics [Quarto slides]. LMU Open Science Center. https://lmu-osc.github.io/train-the-trainer-open-research/leadership-open-research/citation-politics/\n\n\n\nWelcome! This workshop aims to examine the concept of citational politics, its links to knowledge production and dissemination and learn to use some tools and practices for more conscientious citations. Across different sections, we will think about the what and the why of citations and when to use them, examine the mechanisms and consequences of citational inequities and learn how to conduct a citational self-audit, before wrapping up with a summary exercise. This workshop draws inspiration from Sauvé et al. (2025) paper on citational politics.\n\nWho are these materials for?\n\nFuture open research train-the-trainers teaching other open research instructors or educators in higher education (e.g., universities, colleges) and\nAspiring open research instructors and self-learners\n\nwith familiarity about open research challenges, issues and tools.\n\n\nPrerequisites\nYou will need access to a piece of your own work (a report, essay, journal article, blog post, presentation) containing a bibliography with 10 or more references, preferably in .bib or .txt file format (this is needed for the GBAT assessment).\n\n\nLearning objectives\n\nRecognize the social and political context of citations\nExplain why citational practices are not neutral\nIdentify and describe some of the mechanisms and effects of citational inequities\nGive examples of how consequences of citational disparities impact individuals and the research ecosystem\nRecognize the main stages of research from ideas to producing a report, essay, journal article\nClassify which citational tools and practices can be used during each of the four major research stages: planning, project, paper and publication\nAssess the gender diversity of a bibliography from your own work\nSummarize the key terms relating to citational politics (citations, citational politics, citational cliques)\nExplain how to conduct a self-audit of your citation practices\n\n\n\nExport slides\nYou can export these slides as MS PowerPoint (.pptx - in progress) or pdf by clicking below. Note that basic formatting will be applied to the PowerPoint file.\n\n Download slides as PDF",
+    "crumbs": [
+      "Home",
+      "Leadership in Open Research",
+      "Citation politics"
+    ]
+  },
+  {
+    "objectID": "leadership-open-research/citation-politics/index.html#contributors-and-licence-details",
+    "href": "leadership-open-research/citation-politics/index.html#contributors-and-licence-details",
+    "title": "Citation politics",
+    "section": "Contributors and licence details",
+    "text": "Contributors and licence details\nCreator: Middleton, Sara (0000-0001-5307-8029)\nReviewer: Von Grebmer zu Wolfsthurn, Sarah ( 0000-0002-6413-3895)\nConsultant: Azevedo, Flavio ( 0000-0001-9000-8513)\n\n\n\n\n\nThis current work by Sara Lil Middleton, Sarah von Grebmer zu Wolfsthurn, and Flavio Azevedo is licensed under a Creative Commons Attribution 4.0 International SA License (CC-BY-SA 4.0).",
+    "crumbs": [
+      "Home",
+      "Leadership in Open Research",
+      "Citation politics"
+    ]
+  },
+  {
+    "objectID": "leadership-open-research/strategies-leadership/index.html",
+    "href": "leadership-open-research/strategies-leadership/index.html",
+    "title": "Strategies in leadership",
+    "section": "",
+    "text": "Please note, this page is work in progress.",
+    "crumbs": [
+      "Home",
+      "Leadership in Open Research",
+      "Strategies in leadership"
+    ]
+  },
+  {
+    "objectID": "leadership-open-research/strategies-leadership/index.html#about-these-materials",
+    "href": "leadership-open-research/strategies-leadership/index.html#about-these-materials",
+    "title": "Strategies in leadership",
+    "section": "About these materials",
+    "text": "About these materials\n\n\n\n\n\n\nWarningCitation statement\n\n\n\n\n\nPlease cite these materials as: Middleton, S., Verheyen, S., & Von Grebmer Zu Wolfsthurn, S. (2026). Strategies in leadership [Quarto slides]. LMU Open Science Center. https://lmu-osc.github.io/train-the-trainer-open-research/leadership-open-research/strategies-leadership/\n\n\n\nWelcome! These materials focus on how to take action and address challenges within Open Research. Awareness of our own spheres of influence is an important step towards positive change. These materials put into practice the skills learned about effective leadership using case studies that featuring challenges such as doing a preregistration and navigating large-scale collaborations. Equipped with a diverse set of strategies, Open Research leaders can then more confidently apply them to own research and teaching contexts.\nThe case study series on leadership in Open Research is co-developed by the LMU Open Science Center and the Framework for Open and Reproducible Research Training (FORRT).\nCase studies:\n\n\n\n\nCase study\nKey themes\nWhere to find this\n\n\n\n\nContributorship under tension\nAuthorship decision making, CRediT (Contributor Roles Taxonomy), power dynamics\nclick here to access\n\n\nPaulo’s preregistration problem\nPreregistration, supervisor-student relationship, self-advocacy\nclick here to access\n\n\nAlex’s open code dilemma\nGenerative AI, reproducible code\nclick here to access\n\n\nFinn’s struggle to choose a method(ology)\nQualitative research methods, academic rigor\nclick here to access\n\n\nListening beyond the protocol: Roya’s experience with cultural ways of knowing\nQualitative research methods, research ethics\nclick here to access\n\n\n\n\n\nWho are these materials for?\n\nFuture open research train-the-trainers teaching other open research instructors or educators in higher education (e.g., universities, colleges) and\nAspiring open research instructors and self-learners\n\nwith familiarity about open research challenges, issues and tools, as well as a strong familiarity with leadership roles and skills and CRediT roles.\n\n\nPrerequisites\n\n\n\n\nPrerequisite\nDescription\nWhere to find this\n\n\n\n\nBasic familiarity with Open Science practices\nExamples: R, Quarto, Git, GitHub, preregistration, Open Access etc.\nClick here to get familiar with Open Science first\n\n\nFoundational understanding of leadership roles and key skills\nLeadership in Open Science: Skills, values and culture\nClick here to get familiar with leadership in Open Science first\n\n\nKnowledge of CRediT roles\nCRediT - Contributor Roles Taxonomy\nClick here to get familiar with CRediT roles first)\n\n\n\n\n\n\nLearning objectives\nAt the end of this session, you will be able to …\n\nExamine approaches to addressing challenges in Open Science from multiple perspectives to increase breadth of knowledge.\nDiscuss and propose actionable and equitable strategies to address challenges in Open Science as a way to relate to own leadership contexts and build up collective problem-solving skills.\n\n\n\nExport slides\nYou can export these slides as MS PowerPoint (.pptx - in progress) or pdf by clicking below. Note that basic formatting will be applied to the PowerPoint file.\n\n Download slides as PDF \n\n Download slides as .PPTX",
+    "crumbs": [
+      "Home",
+      "Leadership in Open Research",
+      "Strategies in leadership"
+    ]
+  },
+  {
+    "objectID": "leadership-open-research/strategies-leadership/index.html#contributors-and-licence-details",
+    "href": "leadership-open-research/strategies-leadership/index.html#contributors-and-licence-details",
+    "title": "Strategies in leadership",
+    "section": "Contributors and licence details",
+    "text": "Contributors and licence details\nCreator: Middleton, Sara Lil ( 0000-0001-5307-8029)\nReviewer: Verheyen, Steven ( 0000-0002-6778-6744), Von Grebmer zu Wolfsthurn, Sarah ( 0000-0002-6413-3895)\nCase study developers: Mathy, Adrian ( 0000-0001-5307-8029) Plank, Irene Sophia ( 0000-0001-5307-8029) Daniel, Adira ( 0000-0001-5307-8029) Columbus, Alyssa ( 0000-0001-5307-8029)\nAcknowledgements: Flavio Azevedo, Malika Ihle, Max Wan, Sarah Sauve, Hu Chuan-Peng, Richard Telford\n\n\n\n\n\nThis current work by Sara Lil Middleton, Steven Verheyen and Sarah von Grebmer zu Wolfsthurn is licensed under a Creative Commons Attribution 4.0 International SA License (CC-BY-SA 4.0).",
+    "crumbs": [
+      "Home",
+      "Leadership in Open Research",
+      "Strategies in leadership"
+    ]
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "This site was authored by Sarah von Grebmer zu Wolfsthurn, Sara Middleton, Malika Ihle, and Felix Schönbrodt. Additional contributions and reviews were provided by Flavio Azevedo."
+  },
+  {
+    "objectID": "about.html#contributors",
+    "href": "about.html#contributors",
+    "title": "About",
+    "section": "",
+    "text": "This site was authored by Sarah von Grebmer zu Wolfsthurn, Sara Middleton, Malika Ihle, and Felix Schönbrodt. Additional contributions and reviews were provided by Flavio Azevedo."
+  },
+  {
+    "objectID": "about.html#licenses",
+    "href": "about.html#licenses",
+    "title": "About",
+    "section": "Licenses",
+    "text": "Licenses\nThe overall project is available under the CC BY-SA 4.0 license found at LICENSE; all code without any narrative text is also (at your option) available under the CC0 1.0 Universal license found at LICENSE-CODE.\nWhy two licenses? The CC BY-SA 4.0 license is for the content of the website, while the CC0 1.0 Universal license is for the code and configuration files. This is a common practice for websites that include code snippets and other content that may be reused in other projects, particularly because the CC BY-SA 4.0 license is not intended to be used with software."
+  },
+  {
+    "objectID": "about.html#notes",
+    "href": "about.html#notes",
+    "title": "About",
+    "section": "Notes",
+    "text": "Notes\nThis tutorial was primarily written in 2026 using Quarto. Major changes to Quarto can be found at the Quarto website for the most up-to-date information, and to confirm that our tutorial is not out-of-date."
+  },
+  {
+    "objectID": "about.html#tutorial-template-quarto-extension",
+    "href": "about.html#tutorial-template-quarto-extension",
+    "title": "About",
+    "section": "Tutorial Template Quarto Extension",
+    "text": "Tutorial Template Quarto Extension\nThis tutorial was written using the lmu-osc/tutorial-template Quarto extension (callahan2026?)."
+  },
+  {
+    "objectID": "about.html#how-to-cite",
+    "href": "about.html#how-to-cite",
+    "title": "About",
+    "section": "How to Cite",
+    "text": "How to Cite\nTo cite this tutorial, please refer to the project’s CITATION.cff file or use the BibTeX citation provided in the appendix below."
+  },
+  {
+    "objectID": "LICENSE-CODE.html",
+    "href": "LICENSE-CODE.html",
+    "title": "",
+    "section": "",
+    "text": "Code\n\n\n\n\n\n\nCreative Commons Zero v1.0 Universal\nCREATIVE COMMONS CORPORATION IS NOT A LAW FIRM AND DOES NOT PROVIDE LEGAL SERVICES. DISTRIBUTION OF THIS DOCUMENT DOES NOT CREATE AN ATTORNEY-CLIENT RELATIONSHIP. CREATIVE COMMONS PROVIDES THIS INFORMATION ON AN “AS-IS” BASIS. CREATIVE COMMONS MAKES NO WARRANTIES REGARDING THE USE OF THIS DOCUMENT OR THE INFORMATION OR WORKS PROVIDED HEREUNDER, AND DISCLAIMS LIABILITY FOR DAMAGES RESULTING FROM THE USE OF THIS DOCUMENT OR THE INFORMATION OR WORKS PROVIDED HEREUNDER.\n\nStatement of Purpose\nThe laws of most jurisdictions throughout the world automatically confer exclusive Copyright and Related Rights (defined below) upon the creator and subsequent owner(s) (each and all, an “owner”) of an original work of authorship and/or a database (each, a “Work”).\nCertain owners wish to permanently relinquish those rights to a Work for the purpose of contributing to a commons of creative, cultural and scientific works (“Commons”) that the public can reliably and without fear of later claims of infringement build upon, modify, incorporate in other works, reuse and redistribute as freely as possible in any form whatsoever and for any purposes, including without limitation commercial purposes. These owners may contribute to the Commons to promote the ideal of a free culture and the further production of creative, cultural and scientific works, or to gain reputation or greater distribution for their Work in part through the use and efforts of others.\nFor these and/or other purposes and motivations, and without any expectation of additional consideration or compensation, the person associating CC0 with a Work (the “Affirmer”), to the extent that he or she is an owner of Copyright and Related Rights in the Work, voluntarily elects to apply CC0 to the Work and publicly distribute the Work under its terms, with knowledge of his or her Copyright and Related Rights in the Work and the meaning and intended legal effect of CC0 on those rights.\n\nCopyright and Related Rights. A Work made available under CC0 may be protected by copyright and related or neighboring rights (“Copyright and Related Rights”). Copyright and Related Rights include, but are not limited to, the following:\n\nthe right to reproduce, adapt, distribute, perform, display, communicate, and translate a Work;\nmoral rights retained by the original author(s) and/or performer(s);\npublicity and privacy rights pertaining to a person’s image or likeness depicted in a Work;\nrights protecting against unfair competition in regards to a Work, subject to the limitations in paragraph 4(a), below;\nrights protecting the extraction, dissemination, use and reuse of data in a Work;\ndatabase rights (such as those arising under Directive 96/9/EC of the European Parliament and of the Council of 11 March 1996 on the legal protection of databases, and under any national implementation thereof, including any amended or successor version of such directive); and\nother similar, equivalent or corresponding rights throughout the world based on applicable law or treaty, and any national implementations thereof.\n\nWaiver. To the greatest extent permitted by, but not in contravention of, applicable law, Affirmer hereby overtly, fully, permanently, irrevocably and unconditionally waives, abandons, and surrenders all of Affirmer’s Copyright and Related Rights and associated claims and causes of action, whether now known or unknown (including existing as well as future claims and causes of action), in the Work (i) in all territories worldwide, (ii) for the maximum duration provided by applicable law or treaty (including future time extensions), (iii) in any current or future medium and for any number of copies, and (iv) for any purpose whatsoever, including without limitation commercial, advertising or promotional purposes (the “Waiver”). Affirmer makes the Waiver for the benefit of each member of the public at large and to the detriment of Affirmer’s heirs and successors, fully intending that such Waiver shall not be subject to revocation, rescission, cancellation, termination, or any other legal or equitable action to disrupt the quiet enjoyment of the Work by the public as contemplated by Affirmer’s express Statement of Purpose.\nPublic License Fallback. Should any part of the Waiver for any reason be judged legally invalid or ineffective under applicable law, then the Waiver shall be preserved to the maximum extent permitted taking into account Affirmer’s express Statement of Purpose. In addition, to the extent the Waiver is so judged Affirmer hereby grants to each affected person a royalty-free, non transferable, non sublicensable, non exclusive, irrevocable and unconditional license to exercise Affirmer’s Copyright and Related Rights in the Work (i) in all territories worldwide, (ii) for the maximum duration provided by applicable law or treaty (including future time extensions), (iii) in any current or future medium and for any number of copies, and (iv) for any purpose whatsoever, including without limitation commercial, advertising or promotional purposes (the “License”). The License shall be deemed effective as of the date CC0 was applied by Affirmer to the Work. Should any part of the License for any reason be judged legally invalid or ineffective under applicable law, such partial invalidity or ineffectiveness shall not invalidate the remainder of the License, and in such case Affirmer hereby affirms that he or she will not (i) exercise any of his or her remaining Copyright and Related Rights in the Work or (ii) assert any associated claims and causes of action with respect to the Work, in either case contrary to Affirmer’s express Statement of Purpose.\nLimitations and Disclaimers.\n\nNo trademark or patent rights held by Affirmer are waived, abandoned, surrendered, licensed or otherwise affected by this document.\nAffirmer offers the Work as-is and makes no representations or warranties of any kind concerning the Work, express, implied, statutory or otherwise, including without limitation warranties of title, merchantability, fitness for a particular purpose, non infringement, or the absence of latent or other defects, accuracy, or the present or absence of errors, whether or not discoverable, all to the greatest extent permissible under applicable law.\nAffirmer disclaims responsibility for clearing rights of other persons that may apply to the Work or any use thereof, including without limitation any person’s Copyright and Related Rights in the Work. Further, Affirmer disclaims responsibility for obtaining any necessary consents, permissions or other rights required for any use of the Work.\nAffirmer understands and acknowledges that Creative Commons is not a party to this document and has no duty or obligation with respect to this CC0 or use of the Work.\n\n\n\n\n\n\n\n\n\n Back to top"
+  },
+  {
+    "objectID": "workshop-design-workbook/index.html",
+    "href": "workshop-design-workbook/index.html",
+    "title": "Open Research Workshop Design Workbook",
+    "section": "",
+    "text": "Plan and deliver your own Open Research workshop!",
+    "crumbs": [
+      "Home",
+      "Planning and delivering your own open research teaching event!",
+      "Open Research Workshop Design Workbook"
+    ]
+  },
+  {
+    "objectID": "workshop-design-workbook/index.html#about-this-workbook",
+    "href": "workshop-design-workbook/index.html#about-this-workbook",
+    "title": "Open Research Workshop Design Workbook",
+    "section": "About this workbook",
+    "text": "About this workbook\n\n\n\n\n\n\nWarningCitation statement\n\n\n\n\n\nPlease cite these materials as: Middleton, S., & von Grebmer zu Wolfsthurn, S. (2026). Open Research Workshop Design Workbook [Google Document]. LMU Open Science Center and FORRT. DOI: 10.5281/zenodo.23236283\n\n\n\nWelcome! This workbook serves as a blueprint to planning your own teaching event on an Open Research topic of your choice, start-to-finish. This event could be a hands-on workshop, lecture, seminar, course, lecture series, etc. The workbook extends and complements the materials from teaching and leading in open research, it therefore builds up on the skills that you acquired and developed in previous sessions.\nThe workbook is designed to:\n\nAccompany previous sessions on teaching and leading in open research and help consolidate the contents\nSupport and structure your event planning by embedding the teaching and leadership skills acquired by completing previous sessions\nServe as a blueprint to transfer your plans to the real world and deliver the event by outlining logistical and practical considerations for your Open Science event\nProvide additional resources for you to explore before your teaching event\n\n\n\n\n\n\n\nNote\n\n\n\n\n\nThis workbook was originally developed to accompany the LMU Open Science Summer School 2026. You will therefore find occasional references to various parts of the summer school. The completion of the sections, however, remains unaffected.\n\n\n\n\nWho is this workbook for?\nAspiring open research instructors and self-learners planning on teaching about Open Research topics with familiarity about open research challenges, issues and tools.\n\n\nPrerequisites\n\n\n\n\nPrerequisite\nDescription\nWhere to find it\n\n\n\n\nFamiliarity with Open Research concepts and practices\nExamples: Replication crisis, open access, R, version control, preregistration, etc.\nClick here to get familiar with Open Research first\n\n\nDidactic principles\nA firm grasp on didactic tools for teaching\nClick here to get familiar with didactic principles\n\n\nConcept planning\nFamiliarity with techniques to plan, design and structure an Open Research event\nClick here to get familiar with planning and Open Reserch event principles\n\n\nCreating positive learning environments\nFamiliarity with tools to create a supportive learning environment\nClick here to get familiar with how to create a positive learning environment\n\n\nActivation methods\nFamiliarity with tools to actively engage your learners\nClick here to get familiar with activation methods\n\n\nLeadership skills\nFamiliarity with leadership values, challenges and strategies in leading in open research\nClick here to get familiar with leadership skills",
+    "crumbs": [
+      "Home",
+      "Planning and delivering your own open research teaching event!",
+      "Open Research Workshop Design Workbook"
+    ]
+  },
+  {
+    "objectID": "workshop-design-workbook/index.html#how-to-use-this-workbook",
+    "href": "workshop-design-workbook/index.html#how-to-use-this-workbook",
+    "title": "Open Research Workshop Design Workbook",
+    "section": "How to use this workbook",
+    "text": "How to use this workbook\n\nDownloading the workbook\nYou can access the template for the workbook here. This is a view-only Google Document, with a navigation menu on the left side. Download the workbook as an editable file to your own machine or drive (File &gt; Download &gt; Microsoft Word .docx &gt; Save).\n\n View Workbook Template \n\n\n\n\n\n\n\nImportant\n\n\n\n\n\nThis is a template document. Do not make changes directly in the original document, only in your downloaded copy.\n\n\n\n\n\nUsing the workbook\nAfter downloading the workbook, you can proceed as follows:\n\nComplete section by section: Work in chronological order and collect your thoughts on different practical, didactic and leadership elements of designing the event. Each section provides guiding questions to help you formulate your ideas and provides you with prompts and text boxes to add your thoughts.\nWrite down your concrete ideas whenever you see this ✍️ sign and fill in as much as you can\nGoing back and forth between section: It is normal that there will be aspects of the event that, at this moment in time, you are unable to answer. This is totally fine, come back to it later when you have acquired new skills and a better idea for a specific element.\nCreate your own Blueprint for your teaching event: At the end, the idea is for you to generate a complete Blueprint (Section 9) for your open research event to use as a basis for the real-world delivery.\n\n\n\nSupport\nFor any questions or improvement suggestions, please get in touch with the OSC coordinator, Malika Ihle.",
+    "crumbs": [
+      "Home",
+      "Planning and delivering your own open research teaching event!",
+      "Open Research Workshop Design Workbook"
+    ]
+  },
+  {
+    "objectID": "workshop-design-workbook/index.html#contributors-and-licence-details",
+    "href": "workshop-design-workbook/index.html#contributors-and-licence-details",
+    "title": "Open Research Workshop Design Workbook",
+    "section": "Contributors and licence details",
+    "text": "Contributors and licence details\nCreators: Middleton, Sara Lil ( 0000-0001-5307-8029); Von Grebmer Zu Wolfsthurn, Sarah ( 0000-0002-6413-3895)\nReviewer: Ihle, Malika ( 0000-0002-3242-5981)\n\n\n\n\n\nOpen Research Workshop Design Workbook developed by Middleton, Sara Lil and von Grebmer zu Wolfsthurn, Sarah. This work is licensed under a CC-BY-SA 4.0 Creative Commons Attribution 4.0 International SA License. It permits unrestricted re-use, distribution, and reproduction in any medium, provided the original work is properly cited. If you remix, transform, or build upon the material, you must distribute your contributions under the same license as the original.",
+    "crumbs": [
+      "Home",
+      "Planning and delivering your own open research teaching event!",
+      "Open Research Workshop Design Workbook"
+    ]
+  },
+  {
+    "objectID": "leadership-open-research/leadership-skills-culture/index.html",
+    "href": "leadership-open-research/leadership-skills-culture/index.html",
+    "title": "Leadership in Open Research: Skills, values and culture",
+    "section": "",
+    "text": "Please note, this page is work in progress.",
+    "crumbs": [
+      "Home",
+      "Leadership in Open Research",
+      "Leadership in Open Research: Skills, values and culture"
+    ]
+  },
+  {
+    "objectID": "leadership-open-research/leadership-skills-culture/index.html#about-these-materials",
+    "href": "leadership-open-research/leadership-skills-culture/index.html#about-these-materials",
+    "title": "Leadership in Open Research: Skills, values and culture",
+    "section": "About these materials",
+    "text": "About these materials\n\n\n\n\n\n\nWarningCitation statement\n\n\n\n\n\nPlease cite these materials as: Middleton, S., Azevedo, F., Verheyen, S., & Von Grebmer Zu Wolfsthurn, S. (2026). Leadership in Open Research: Skills, values and culture [Quarto slides]. LMU Open Science Center. https://lmu-osc.github.io/train-the-trainer-open-research/leadership-open-research/leadership-skills-culture/\n\n\n\nWelcome! These materials are intended to provide future open research instructors and train-the-trainers with the knowledge and skills to be effective leaders in their own contexts. These materials examine the key leadership skills and explore how values shape styles of leadership, influence research and learning culture and ways of working. These materials link to a case study of Open Science leadership at the Framework for Open and Reproducible Research Training (FORRT). Click here to access the materials.\n\nWho are these materials for?\n\nFuture open research train-the-trainers teaching other open research instructors or educators in higher education (e.g., universities, colleges) and\nAspiring open research instructors and self-learners\n\nwith familiarity about open research challenges, issues and tools.\n\n\nPrerequisites\n\n\n\n\nPrerequisite\nDescription\nWhere to find this\n\n\n\n\nBasic familiarity with Open Science practices\nExamples: R, Quarto, Git, GitHub, preregistration, Open Access etc.\nClick here to get familiar with Open Science first\n\n\n\n\n\n\nLearning objectives\nAt the end of this session, you will be able to …\n\nIdentify and describe key effective leadership qualities to build on existing knowledge and experiences\nIdentify own leadership values which you can adopt in your leadership contexts\nRecognize where values of effective leadership and Open Science overlap to strengthen your capacity as leaders in Open Science\nExamine how social context influences leadership and open research culture\n\n\n\nExport slides\nYou can export these slides as MS PowerPoint or pdf by clicking below. Note that basic formatting will be applied to the PowerPoint file.\n\n Download slides as PDF \n\n Download slides as .PPTX \n\n\nAdditional materials\nLeadership in Open Science summary figure: https://zenodo.org/records/22655511",
+    "crumbs": [
+      "Home",
+      "Leadership in Open Research",
+      "Leadership in Open Research: Skills, values and culture"
+    ]
+  },
+  {
+    "objectID": "leadership-open-research/leadership-skills-culture/index.html#contributors-and-licence-details",
+    "href": "leadership-open-research/leadership-skills-culture/index.html#contributors-and-licence-details",
+    "title": "Leadership in Open Research: Skills, values and culture",
+    "section": "Contributors and licence details",
+    "text": "Contributors and licence details\nCreator: Middleton, Sara Lil ( 0000-0001-5307-8029), Azevedo, Flavio ( 0000-0001-9000-8513)\nReviewer: Verheyen, Steven ( 0000-0002-6778-6744), Von Grebmer Zu Wolfsthurn, Sarah ( 0000-0002-6413-3895)\nAcknowledgements: Elisabeth Bik, Fotis Mystakopoulos, Beth Montague-Hellen\n\n\n\n\n\nThis current work by Sara Lil Middleton, Flavio Azevedo, Steven Verheyen and Sarah von Grebmer zu Wolfsthurn is licensed under a Creative Commons Attribution 4.0 International SA License (CC-BY-SA 4.0).",
+    "crumbs": [
+      "Home",
+      "Leadership in Open Research",
+      "Leadership in Open Research: Skills, values and culture"
+    ]
+  },
+  {
+    "objectID": "leadership-open-research/challenges-leadership/index.html",
+    "href": "leadership-open-research/challenges-leadership/index.html",
+    "title": "Challenges in leadership",
+    "section": "",
+    "text": "Please note, this page is work in progress.",
+    "crumbs": [
+      "Home",
+      "Leadership in Open Research",
+      "Challenges in leadership"
+    ]
+  },
+  {
+    "objectID": "leadership-open-research/challenges-leadership/index.html#about-these-materials",
+    "href": "leadership-open-research/challenges-leadership/index.html#about-these-materials",
+    "title": "Challenges in leadership",
+    "section": "About these materials",
+    "text": "About these materials\n\n\n\n\n\n\nWarningCitation statement\n\n\n\n\n\nPlease cite these materials as: Middleton, S., Verheyen, S., & Von Grebmer Zu Wolfsthurn, S. (2026). Challenges in leadership [Quarto slides]. LMU Open Science Center. https://lmu-osc.github.io/train-the-trainer-open-research/leadership-open-research/challenges-leadership/\n\n\n\nWelcome! These materials are intended to provide future open research instructors and train-the-trainers with the awareness of the variety of challenges in adopting Open Research practices. Open Research as a movement is growing. Awareness of open research principles and practices is uneven across teams, disciplines and institutions which can bring about challenges for leaders. These materials cover some of the reasons behind challenges and provide practical support for leaders to recognize where their sphere of influence lies through a challenge mapping exercise.\n\nWho are these materials for?\n\nFuture open research train-the-trainers teaching other open research instructors or educators in higher education (e.g., universities, colleges) and\nAspiring open research instructors and self-learners\n\nwith familiarity about open research challenges, issues and tools, as well as a strong familiarity with leadership roles and skills.\n\n\nPrerequisites\n\n\n\n\nPrerequisite\nDescription\nWhere to find this\n\n\n\n\nBasic familiarity with Open Science practices\nExamples: R, Quarto, Git, GitHub, preregistration, Open Access etc.\nClick here to get familiar with Open Science first\n\n\nFoundational understanding of leadership roles and key skills\nLeadership in Open Science: Skills, values and culture\nClick here to get familiar with leadership in Open Science first\n\n\n\n\n\n\nLearning objectives\nAt the end of this session, you will be able to …\n\nIdentify challenges in adopting Open Science practices and examine reasons behind them to raise awareness of possible barriers you and others may encounter\nDistinguish between challenges according to whether they occur at individual, interpersonal, institutional or systemic levels to practice a key problem-solving leadership skill\n\n\n\nExport slides\nYou can export these slides as MS PowerPoint (.pptx - in progress) or pdf by clicking below. Note that basic formatting will be applied to the PowerPoint file.\n\n Download slides as PDF \n\n Download slides as PPTX",
+    "crumbs": [
+      "Home",
+      "Leadership in Open Research",
+      "Challenges in leadership"
+    ]
+  },
+  {
+    "objectID": "leadership-open-research/challenges-leadership/index.html#contributors-and-licence-details",
+    "href": "leadership-open-research/challenges-leadership/index.html#contributors-and-licence-details",
+    "title": "Challenges in leadership",
+    "section": "Contributors and licence details",
+    "text": "Contributors and licence details\nCreator: Middleton, Sara Lil ( 0000-0001-5307-8029)\nReviewer: Verheyen, Steven ( 0000-0002-6778-6744), Von Grebmer zu Wolfsthurn, Sarah ( 0000-0002-6413-3895)\nAcknowledgements: Richard Dushime Mudahera, Brian Nosek\n\n\n\n\n\nThis current work by Sara Lil Middleton, Steven Verheyen and Sarah von Grebmer zu Wolfsthurn is licensed under a Creative Commons Attribution 4.0 International SA License (CC-BY-SA 4.0).",
+    "crumbs": [
+      "Home",
+      "Leadership in Open Research",
+      "Challenges in leadership"
+    ]
+  },
+  {
+    "objectID": "help.html",
+    "href": "help.html",
+    "title": "Help and troubleshooting",
+    "section": "",
+    "text": "If you get stuck, remember to read the pre-requisites section for each module and submodule. This may give you an important hint of content that may be critical to the current submodule. If you are encountering a bug, please open an issue on GitHub describing which materials you were using and what went wrong."
+  },
+  {
+    "objectID": "help.html#i-am-stuck---what-do-i-do",
+    "href": "help.html#i-am-stuck---what-do-i-do",
+    "title": "Help and troubleshooting",
+    "section": "",
+    "text": "If you get stuck, remember to read the pre-requisites section for each module and submodule. This may give you an important hint of content that may be critical to the current submodule. If you are encountering a bug, please open an issue on GitHub describing which materials you were using and what went wrong."
+  },
+  {
+    "objectID": "help.html#faq",
+    "href": "help.html#faq",
+    "title": "Help and troubleshooting",
+    "section": "FAQ",
+    "text": "FAQ\nSee the Frequently asked questions on the overview page for answers about prerequisites, prior open research familiarity, and using the materials outside LMU Munich."
+  },
+  {
+    "objectID": "help.html#contact",
+    "href": "help.html#contact",
+    "title": "Help and troubleshooting",
+    "section": "Contact",
+    "text": "Contact\nFor any other questions, ideas, feedback or suggestions, please contact the program coordinator, Sarah von Grebmer (LMU Open Science Center)."
+  },
+  {
+    "objectID": "LICENSE.html",
+    "href": "LICENSE.html",
+    "title": "",
+    "section": "",
+    "text": "Code"
+  },
+  {
+    "objectID": "LICENSE.html#creative-commons-attribution-sharealike-4.0-international-public-license",
+    "href": "LICENSE.html#creative-commons-attribution-sharealike-4.0-international-public-license",
+    "title": "",
+    "section": "Creative Commons Attribution-ShareAlike 4.0 International Public License",
+    "text": "Creative Commons Attribution-ShareAlike 4.0 International Public License\nBy exercising the Licensed Rights (defined below), You accept and agree to be bound by the terms and conditions of this Creative Commons Attribution-ShareAlike 4.0 International Public License (“Public License”). To the extent this Public License may be interpreted as a contract, You are granted the Licensed Rights in consideration of Your acceptance of these terms and conditions, and the Licensor grants You such rights in consideration of benefits the Licensor receives from making the Licensed Material available under these terms and conditions.\n\nSection 1 – Definitions.\n\nAdapted Material means material subject to Copyright and Similar Rights that is derived from or based upon the Licensed Material and in which the Licensed Material is translated, altered, arranged, transformed, or otherwise modified in a manner requiring permission under the Copyright and Similar Rights held by the Licensor. For purposes of this Public License, where the Licensed Material is a musical work, performance, or sound recording, Adapted Material is always produced where the Licensed Material is synched in timed relation with a moving image.\nAdapter’s License means the license You apply to Your Copyright and Similar Rights in Your contributions to Adapted Material in accordance with the terms and conditions of this Public License.\nBY-SA Compatible License means a license listed at creativecommons.org/compatiblelicenses, approved by Creative Commons as essentially the equivalent of this Public License.\nCopyright and Similar Rights means copyright and/or similar rights closely related to copyright including, without limitation, performance, broadcast, sound recording, and Sui Generis Database Rights, without regard to how the rights are labeled or categorized. For purposes of this Public License, the rights specified in Section 2(b)(1)-(2) are not Copyright and Similar Rights.\nEffective Technological Measures means those measures that, in the absence of proper authority, may not be circumvented under laws fulfilling obligations under Article 11 of the WIPO Copyright Treaty adopted on December 20, 1996, and/or similar international agreements.\nExceptions and Limitations means fair use, fair dealing, and/or any other exception or limitation to Copyright and Similar Rights that applies to Your use of the Licensed Material.\nLicense Elements means the license attributes listed in the name of a Creative Commons Public License. The License Elements of this Public License are Attribution and ShareAlike.\nLicensed Material means the artistic or literary work, database, or other material to which the Licensor applied this Public License.\nLicensed Rights means the rights granted to You subject to the terms and conditions of this Public License, which are limited to all Copyright and Similar Rights that apply to Your use of the Licensed Material and that the Licensor has authority to license.\nLicensor means the individual(s) or entity(ies) granting rights under this Public License.\nShare means to provide material to the public by any means or process that requires permission under the Licensed Rights, such as reproduction, public display, public performance, distribution, dissemination, communication, or importation, and to make material available to the public including in ways that members of the public may access the material from a place and at a time individually chosen by them.\nSui Generis Database Rights means rights other than copyright resulting from Directive 96/9/EC of the European Parliament and of the Council of 11 March 1996 on the legal protection of databases, as amended and/or succeeded, as well as other essentially equivalent rights anywhere in the world.\nYou means the individual or entity exercising the Licensed Rights under this Public License. Your has a corresponding meaning.\n\n\n\nSection 2 – Scope.\n\nLicense grant.\n\nSubject to the terms and conditions of this Public License, the Licensor hereby grants You a worldwide, royalty-free, non-sublicensable, non-exclusive, irrevocable license to exercise the Licensed Rights in the Licensed Material to:\nA. reproduce and Share the Licensed Material, in whole or in part; and\nB. produce, reproduce, and Share Adapted Material.\nExceptions and Limitations. For the avoidance of doubt, where Exceptions and Limitations apply to Your use, this Public License does not apply, and You do not need to comply with its terms and conditions.\nTerm. The term of this Public License is specified in Section 6(a).\nMedia and formats; technical modifications allowed. The Licensor authorizes You to exercise the Licensed Rights in all media and formats whether now known or hereafter created, and to make technical modifications necessary to do so. The Licensor waives and/or agrees not to assert any right or authority to forbid You from making technical modifications necessary to exercise the Licensed Rights, including technical modifications necessary to circumvent Effective Technological Measures. For purposes of this Public License, simply making modifications authorized by this Section 2(a)(4) never produces Adapted Material.\nDownstream recipients.\nA. Offer from the Licensor – Licensed Material. Every recipient of the Licensed Material automatically receives an offer from the Licensor to exercise the Licensed Rights under the terms and conditions of this Public License.\nB. Additional offer from the Licensor – Adapted Material. Every recipient of Adapted Material from You automatically receives an offer from the Licensor to exercise the Licensed Rights in the Adapted Material under the conditions of the Adapter’s License You apply.\nC. No downstream restrictions. You may not offer or impose any additional or different terms or conditions on, or apply any Effective Technological Measures to, the Licensed Material if doing so restricts exercise of the Licensed Rights by any recipient of the Licensed Material.\nNo endorsement. Nothing in this Public License constitutes or may be construed as permission to assert or imply that You are, or that Your use of the Licensed Material is, connected with, or sponsored, endorsed, or granted official status by, the Licensor or others designated to receive attribution as provided in Section 3(a)(1)(A)(i).\n\nOther rights.\n\nMoral rights, such as the right of integrity, are not licensed under this Public License, nor are publicity, privacy, and/or other similar personality rights; however, to the extent possible, the Licensor waives and/or agrees not to assert any such rights held by the Licensor to the limited extent necessary to allow You to exercise the Licensed Rights, but not otherwise.\nPatent and trademark rights are not licensed under this Public License.\nTo the extent possible, the Licensor waives any right to collect royalties from You for the exercise of the Licensed Rights, whether directly or through a collecting society under any voluntary or waivable statutory or compulsory licensing scheme. In all other cases the Licensor expressly reserves any right to collect such royalties.\n\n\n\n\nSection 3 – License Conditions.\nYour exercise of the Licensed Rights is expressly made subject to the following conditions.\n\nAttribution.\n\nIf You Share the Licensed Material (including in modified form), You must:\nA. retain the following if it is supplied by the Licensor with the Licensed Material:\n\nidentification of the creator(s) of the Licensed Material and any others designated to receive attribution, in any reasonable manner requested by the Licensor (including by pseudonym if designated);\na copyright notice;\na notice that refers to this Public License;\na notice that refers to the disclaimer of warranties;\na URI or hyperlink to the Licensed Material to the extent reasonably practicable;\n\nB. indicate if You modified the Licensed Material and retain an indication of any previous modifications; and\nC. indicate the Licensed Material is licensed under this Public License, and include the text of, or the URI or hyperlink to, this Public License.\nYou may satisfy the conditions in Section 3(a)(1) in any reasonable manner based on the medium, means, and context in which You Share the Licensed Material. For example, it may be reasonable to satisfy the conditions by providing a URI or hyperlink to a resource that includes the required information.\nIf requested by the Licensor, You must remove any of the information required by Section 3(a)(1)(A) to the extent reasonably practicable.\n\nShareAlike.\n\nIn addition to the conditions in Section 3(a), if You Share Adapted Material You produce, the following conditions also apply.\n\nThe Adapter’s License You apply must be a Creative Commons license with the same License Elements, this version or later, or a BY-SA Compatible License.\nYou must include the text of, or the URI or hyperlink to, the Adapter’s License You apply. You may satisfy this condition in any reasonable manner based on the medium, means, and context in which You Share Adapted Material.\nYou may not offer or impose any additional or different terms or conditions on, or apply any Effective Technological Measures to, Adapted Material that restrict exercise of the rights granted under the Adapter’s License You apply.\n\n\n\nSection 4 – Sui Generis Database Rights.\nWhere the Licensed Rights include Sui Generis Database Rights that apply to Your use of the Licensed Material:\n\nfor the avoidance of doubt, Section 2(a)(1) grants You the right to extract, reuse, reproduce, and Share all or a substantial portion of the contents of the database;\nif You include all or a substantial portion of the database contents in a database in which You have Sui Generis Database Rights, then the database in which You have Sui Generis Database Rights (but not its individual contents) is Adapted Material, including for purposes of Section 3(b); and\nYou must comply with the conditions in Section 3(a) if You Share all or a substantial portion of the contents of the database.\n\nFor the avoidance of doubt, this Section 4 supplements and does not replace Your obligations under this Public License where the Licensed Rights include other Copyright and Similar Rights.\n\n\nSection 5 – Disclaimer of Warranties and Limitation of Liability.\n\nUnless otherwise separately undertaken by the Licensor, to the extent possible, the Licensor offers the Licensed Material as-is and as-available, and makes no representations or warranties of any kind concerning the Licensed Material, whether express, implied, statutory, or other. This includes, without limitation, warranties of title, merchantability, fitness for a particular purpose, non-infringement, absence of latent or other defects, accuracy, or the presence or absence of errors, whether or not known or discoverable. Where disclaimers of warranties are not allowed in full or in part, this disclaimer may not apply to You.\nTo the extent possible, in no event will the Licensor be liable to You on any legal theory (including, without limitation, negligence) or otherwise for any direct, special, indirect, incidental, consequential, punitive, exemplary, or other losses, costs, expenses, or damages arising out of this Public License or use of the Licensed Material, even if the Licensor has been advised of the possibility of such losses, costs, expenses, or damages. Where a limitation of liability is not allowed in full or in part, this limitation may not apply to You.\nThe disclaimer of warranties and limitation of liability provided above shall be interpreted in a manner that, to the extent possible, most closely approximates an absolute disclaimer and waiver of all liability.\n\n\n\nSection 6 – Term and Termination.\n\nThis Public License applies for the term of the Copyright and Similar Rights licensed here. However, if You fail to comply with this Public License, then Your rights under this Public License terminate automatically.\nWhere Your right to use the Licensed Material has terminated under Section 6(a), it reinstates:\n\nautomatically as of the date the violation is cured, provided it is cured within 30 days of Your discovery of the violation; or\nupon express reinstatement by the Licensor.\n\nFor the avoidance of doubt, this Section 6(b) does not affect any right the Licensor may have to seek remedies for Your violations of this Public License.\nFor the avoidance of doubt, the Licensor may also offer the Licensed Material under separate terms or conditions or stop distributing the Licensed Material at any time; however, doing so will not terminate this Public License.\nSections 1, 5, 6, 7, and 8 survive termination of this Public License.\n\n\n\nSection 7 – Other Terms and Conditions.\n\nThe Licensor shall not be bound by any additional or different terms or conditions communicated by You unless expressly agreed.\nAny arrangements, understandings, or agreements regarding the Licensed Material not stated herein are separate from and independent of the terms and conditions of this Public License.\n\n\n\nSection 8 – Interpretation.\n\nFor the avoidance of doubt, this Public License does not, and shall not be interpreted to, reduce, limit, restrict, or impose conditions on any use of the Licensed Material that could lawfully be made without permission under this Public License.\nTo the extent possible, if any provision of this Public License is deemed unenforceable, it shall be automatically reformed to the minimum extent necessary to make it enforceable. If the provision cannot be reformed, it shall be severed from this Public License without affecting the enforceability of the remaining terms and conditions.\nNo term or condition of this Public License will be waived and no failure to comply consented to unless expressly agreed to by the Licensor.\nNothing in this Public License constitutes or may be interpreted as a limitation upon, or waiver of, any privileges and immunities that apply to the Licensor or You, including from the legal processes of any jurisdiction or authority.\n\n\nCreative Commons is not a party to its public licenses. Notwithstanding, Creative Commons may elect to apply one of its public licenses to material it publishes and in those instances will be considered the “Licensor.” The text of the Creative Commons public licenses is dedicated to the public domain under the CC0 Public Domain Dedication. Except for the limited purpose of indicating that material is shared under a Creative Commons public license or as otherwise permitted by the Creative Commons policies published at creativecommons.org/policies, Creative Commons does not authorize the use of the trademark “Creative Commons” or any other trademark or logo of Creative Commons without its prior written consent including, without limitation, in connection with any unauthorized modifications to any of its public licenses or any other arrangements, understandings, or agreements concerning use of licensed material. For the avoidance of doubt, this paragraph does not form part of the public licenses.\nCreative Commons may be contacted at creativecommons.org."
+  },
+  {
+    "objectID": "template-folder/example-topic/index.html",
+    "href": "template-folder/example-topic/index.html",
+    "title": "FOR CONTENT CREATORS ONLY: Introduction to Topic",
+    "section": "",
+    "text": "WarningCopy this template - do not edit directly\n\n\n\n\n\nThis is a template landing page with an example slide deck embedded within. Create your own folder and copy these materials (index file, slides qmd, images and assets folders) - do not edit the template directly. Get inspiration from other landing pages and completed slide decks. Delete this call-out box when the materials are final.\nClick here to see the materials in full screen",
+    "crumbs": [
+      "Home",
+      "Template folder for material creators",
+      "FOR CONTENT CREATORS ONLY: Introduction to Topic"
+    ]
+  },
+  {
+    "objectID": "template-folder/example-topic/index.html#about-these-materials",
+    "href": "template-folder/example-topic/index.html#about-these-materials",
+    "title": "FOR CONTENT CREATORS ONLY: Introduction to Topic",
+    "section": "About these materials",
+    "text": "About these materials\n\n\n\n\n\n\nWarningCitation statement\n\n\n\n\n\nPlease cite these materials as: Name, E., Name, M., Name, F., & Name, S. (2026). Title of Slidedeck [Quarto slides]. LMU Open Science Center. https://lmu-osc.github.io/teaching-material-for-novices/open-research-tools/topic\n\n\n\n[Example text for Quarto] Welcome! This workshop is intended to introduce Quarto, an open-source publishing system that allows users to combine text, code, and other outputs to create reproducible reports, presentations, and websites. Learners will experience the basic workflow of creating and editing Quarto documents, rendering them into different formats, and using Quarto within an R-based research workflow. Learners will focus on practicing different Quarto elements to structure documents, include analysis results, and control the appearance of their outputs. In addition, the session demonstrates how to add citations and automatically generate a bibliography using Zotero. Through this guided, hands-on tutorial, learners will create their own Quarto document, render it into a finished output, and learn how to publish and share their work online using GitHub Pages.\n\nWho are these materials for?\n\nFuture open research train-the-trainers teaching other open research instructors or educators in higher education (e.g., universities, colleges) and\nAspiring open research instructors and self-learners\n\nwith familiarity about open research challenges, issues and tools.\n\n\nPrerequisites\n\n\n\n\nPrerequisite\nDescription\nWhere to find it\n\n\n\n\nR and RStudio installed\nLatest versions of both R and RStudio\nDownload RStudio\n\n\nBasic R skills\nIntroduction to R - Part I\nAccess here\n\n\nZotero\nReference Management Tool\nDownload Link\n\n\n\n\n\n\nLearning objectives\nAt the end of this session, you will be able to …\n\nCreate, edit, and render Quarto documents\nUse key Quarto features like code chunks, YAML headers, citations, and output formatting\nInsert citations and generate a bibliography with Zotero directly into the Quarto document\nPublish and share your work using GitHub Pages",
+    "crumbs": [
+      "Home",
+      "Template folder for material creators",
+      "FOR CONTENT CREATORS ONLY: Introduction to Topic"
+    ]
+  },
+  {
+    "objectID": "template-folder/example-topic/index.html#download-materials",
+    "href": "template-folder/example-topic/index.html#download-materials",
+    "title": "FOR CONTENT CREATORS ONLY: Introduction to Topic",
+    "section": "Download materials",
+    "text": "Download materials\n\nExport slides\nYou can export these slides as MS PowerPoint (.pptx - in progress) or pdf by clicking below. Note that basic formatting will be applied to the PowerPoint file.\n\n Download slides as PDF \n\n\nSupplementary files\n\n Download the example cheatsheet",
+    "crumbs": [
+      "Home",
+      "Template folder for material creators",
+      "FOR CONTENT CREATORS ONLY: Introduction to Topic"
+    ]
+  },
+  {
+    "objectID": "template-folder/example-topic/index.html#contributors-and-licence-details",
+    "href": "template-folder/example-topic/index.html#contributors-and-licence-details",
+    "title": "FOR CONTENT CREATORS ONLY: Introduction to Topic",
+    "section": "Contributors and licence details",
+    "text": "Contributors and licence details\nCreator: Von Grebmer Zu Wolfsthurn, Sarah ( 0000-0002-6413-3895)\nReviewer: Ihle, Malika ( 0000-0002-3242-5981)\nConsultant: Schönbrodt, Felix (0000-0002-8282-3910)\n\n\n\n\n\nThis work was originally created by FirstName Name under a CC-BY-SA 4.0 Creative Commons Attribution 4.0 SA International License. It was subsequently adapted by FirstName Name. This current work by FirstName Name and FirstName Name is licensed under a CC-BY-SA 4.0 Creative Commons Attribution 4.0 International SA License. Code snippets are dedicated to the public domain and are licensed under a Creative Commons Universal License (CC0 1.0).",
+    "crumbs": [
+      "Home",
+      "Template folder for material creators",
+      "FOR CONTENT CREATORS ONLY: Introduction to Topic"
+    ]
+  },
+  {
+    "objectID": "teaching-open-research/creating-learning-environment/index.html",
+    "href": "teaching-open-research/creating-learning-environment/index.html",
+    "title": "Creating a positive learning environment for Open Research teaching events",
+    "section": "",
+    "text": "Build the room to grow and learn.\nClick here to see the materials in full screen",
+    "crumbs": [
+      "Home",
+      "Teaching Open Research",
+      "Creating a positive learning environment for Open Research teaching events"
+    ]
+  },
+  {
+    "objectID": "teaching-open-research/creating-learning-environment/index.html#about-these-materials",
+    "href": "teaching-open-research/creating-learning-environment/index.html#about-these-materials",
+    "title": "Creating a positive learning environment for Open Research teaching events",
+    "section": "About these materials",
+    "text": "About these materials\n\n\n\n\n\n\nWarningCitation statement\n\n\n\n\n\nPlease cite these materials as: Von Grebmer zu Wolfsthurn, S., Middleton, S., Ihle, M., & Schönbrodt, F. (2026). Creating a positive learning environment for Open Research teaching events [Quarto slides]. LMU Open Science Center. https://lmu-osc.github.io/train-the-trainer-open-research/teaching-open-research/creating-learning-environment/\n\n\n\nWelcome! This workshop is intended to provide future open research instructors and train-the-trainers with practical skills for creating positive and inclusive learning environments when teaching open research. Through real-life examples and hands-on exercises, we will explore how instructors’ behaviors, attitudes, communication, and interaction with learners can influence motivation, engagement, and learning success. We will then discover strategies for fostering a growth mindset, active listening, using inclusive language, and taking different perspectives of your learners into account.\n\nWho are these materials for?\n\nFuture open research train-the-trainers teaching other open research instructors or educators in higher education (e.g., universities, colleges) and\nAspiring open research instructors and self-learners\n\nwith familiarity about open research challenges, issues and tools, basic didactic skills and a firm grasp on conceptualizing and designing open research teaching events.\n\n\nPrerequisites\n\n\n\n\nPrerequisite\nDescription\nLink/Where to find it\n\n\n\n\nFamiliarity with Open Science concepts and practices\nExamples: Replication crisis, open access, R, version control, preregistration, etc.\nClick here to get familiar with Open Research first\n\n\nDidactic principles\nA firm grasp on didactic tools for teaching\nClick here to get familiar with didactic principles\n\n\nConcept planning\nFamiliarity with techniques to plan, design and structure an Open Research event\nClick here to get familiar with planning and Open Reserch event principles\n\n\n\n\n\n\nLearning objectives\nAt the end of this session, you will be able to …\n\nDescribe the key elements of a positive learning environment\nCharacterize strategies for creating a positive learning environment, including the roles of verbal strategies, body language, growth mindset, interaction norms, perspective-taking, role modelling and inclusive language\nDescribe the impact of a growth mindset and interaction norms on the learning environment\nReflect which strategies for creating a positive learning environment apply in the Open Research context\n\n\n\nExport slides\nYou can export these slides as MS PowerPoint (.pptx - in progress) or pdf by clicking below. Note that basic formatting will be applied to the PowerPoint file.\n\n Download slides as PDF",
+    "crumbs": [
+      "Home",
+      "Teaching Open Research",
+      "Creating a positive learning environment for Open Research teaching events"
+    ]
+  },
+  {
+    "objectID": "teaching-open-research/creating-learning-environment/index.html#contributors-and-licence-details",
+    "href": "teaching-open-research/creating-learning-environment/index.html#contributors-and-licence-details",
+    "title": "Creating a positive learning environment for Open Research teaching events",
+    "section": "Contributors and licence details",
+    "text": "Contributors and licence details\nCreator: Von Grebmer zu Wolfsthurn, Sarah ( 0000-0002-6413-3895)\nReviewer: Middleton, Sara (0000-0001-5307-8029)\nReviewer: Schönbrodt, Felix ( 0000-0002-8282-3910)\nConsultant: Ihle, Malika ( 0000-0002-3242-5981)\n\n\n\n\n\nThis current work by Sarah von Grebmer zu Wolfsthurn, Sara Lil Middleton, Malika Ihle and Felix Schönbrodt is licensed under a Creative Commons Attribution 4.0 International SA License (CC-BY-SA 4.0).",
+    "crumbs": [
+      "Home",
+      "Teaching Open Research",
+      "Creating a positive learning environment for Open Research teaching events"
+    ]
+  },
+  {
+    "objectID": "teaching-open-research/concept-planning/index.html",
+    "href": "teaching-open-research/concept-planning/index.html",
+    "title": "Concept planning for Open Research events",
+    "section": "",
+    "text": "Plan it. Teach it.\nClick here to see the materials in full screen",
+    "crumbs": [
+      "Home",
+      "Teaching Open Research",
+      "Concept planning for Open Research events"
+    ]
+  },
+  {
+    "objectID": "teaching-open-research/concept-planning/index.html#about-these-materials",
+    "href": "teaching-open-research/concept-planning/index.html#about-these-materials",
+    "title": "Concept planning for Open Research events",
+    "section": "About these materials",
+    "text": "About these materials\n\n\n\n\n\n\nWarningCitation statement\n\n\n\n\n\nPlease cite these materials as: Von Grebmer zu Wolfsthurn, S., Middleton, S., Ihle, M., & Schönbrodt, F. (2026). Concept planning for Open Research events [Quarto slides]. LMU Open Science Center. https://lmu-osc.github.io/train-the-trainer-open-research/teaching-open-research/concept-planning/\n\n\n\nWelcome! This workshop is intended to provide future open research instructors and train-the-trainers with practical skills for planning and organizing teaching events on Open Research topics. Through a mix of theoretical elements and hands-on exercises, we will explore practical considerations for planning an Open Research event, and discover how to effectively design and structure a teaching event so that learners have time to arrive and orient themselves, reactivate prior knowledge, get familiar and process new content and obtain feedback on their learning progress. In this, we will also learn how to boost motivation in your learners and how to provide constructive feedback.\n\nWho are these materials for?\n\nFuture open research train-the-trainers teaching other open research instructors or educators in higher education (e.g., universities, colleges) and\nAspiring open research instructors and self-learners\n\nwith familiarity about open research challenges, issues and tools and basic didactic skills.\n\n\nPrerequisites\n\n\n\n\nPrerequisite\nDescription\nLink/Where to find it\n\n\n\n\nFamiliarity with Open Science concepts and practices\nExamples: Replication crisis, open access, R, version control, preregistration, etc.\nClick here to get familiar with Open Research first\n\n\nDidactic principles\nA firm grasp on didactic tools for teaching\nClick here to get familiar with didactic principles\n\n\n\n\n\n\nLearning objectives\nAt the end of this session, you will be able to …\n\nConsider practical and logistical challenges of organizing an Open Research event\nStructure an Open Research event according to the five phases of the ARIPE+ scheme (Städeli et al. 2013) to facilitate the learning process\nApply techniques to enhance motivation in your learners\nUnderstand key elements of constructive feedback\n\n\n\nExport slides\nYou can export these slides as MS PowerPoint (.pptx - in progress) or pdf by clicking below. Note that basic formatting will be applied to the PowerPoint file.\n\n Download slides as PDF",
+    "crumbs": [
+      "Home",
+      "Teaching Open Research",
+      "Concept planning for Open Research events"
+    ]
+  },
+  {
+    "objectID": "teaching-open-research/concept-planning/index.html#contributors-and-licence-details",
+    "href": "teaching-open-research/concept-planning/index.html#contributors-and-licence-details",
+    "title": "Concept planning for Open Research events",
+    "section": "Contributors and licence details",
+    "text": "Contributors and licence details\nCreator: Von Grebmer zu Wolfsthurn, Sarah ( 0000-0002-6413-3895)\nReviewer: Middleton, Sara (0000-0001-5307-8029)\nReviewer: Schönbrodt, Felix ( 0000-0002-8282-3910)\nConsultant: Ihle, Malika ( 0000-0002-3242-5981)\n\n\n\n\n\nThis current work by Sarah von Grebmer zu Wolfsthurn, Sara Lil Middleton, Malika Ihle and Felix Schönbrodt is licensed under a Creative Commons Attribution 4.0 International SA License (CC-BY-SA 4.0).",
+    "crumbs": [
+      "Home",
+      "Teaching Open Research",
+      "Concept planning for Open Research events"
+    ]
+  },
+  {
     "objectID": "footer/privacy.html",
     "href": "footer/privacy.html",
     "title": "Privacy Policy",
@@ -942,68 +1005,5 @@
     "title": "Privacy Policy",
     "section": "Matomo Tracking Opt-Out",
     "text": "Matomo Tracking Opt-Out\nThis opt-out is only for the Matomo web analytics tool in use directly the LMU Open Science Center website. It does not affect any other tracking or analytics tools that may be in use on this site, including those used by GitHub Pages."
-  },
-  {
-    "objectID": "footer/imprint.html",
-    "href": "footer/imprint.html",
-    "title": "Imprint and Disclaimer",
-    "section": "",
-    "text": "Information pursuant to § 5 Telemedia Law and § 18 Abs. 2 Medienstaatsvertrag (MStV)\nLudwig-Maximilians-Universität München is a state institution of the Free State of Bavaria and a legal entity under public law (Art. 4 (1) sentence 1 BayHIG). It is legally represented by its President, Professor Dr. med. Dr. h.c. Matthias H. Tschöp."
-  },
-  {
-    "objectID": "footer/imprint.html#address",
-    "href": "footer/imprint.html#address",
-    "title": "Imprint and Disclaimer",
-    "section": "Address",
-    "text": "Address\nLudwig-Maximilians-Universität München\nGeschwister-Scholl-Platz 1\n80539 Munich\nPhone: +49 (0) 89 / 2180-0\nWeb presence: https://www.lmu.de/de/index.html\nContact: poststelle@verwaltung.uni-muenchen.de\nAddition contact information"
-  },
-  {
-    "objectID": "footer/imprint.html#notices-for-encrypted-communication",
-    "href": "footer/imprint.html#notices-for-encrypted-communication",
-    "title": "Imprint and Disclaimer",
-    "section": "Notices for encrypted communication",
-    "text": "Notices for encrypted communication\nIn the event that you wish to send us an encrypted message, please use the following public X509-certificate for encryption of your message."
-  },
-  {
-    "objectID": "footer/imprint.html#authorized-oversight-agency",
-    "href": "footer/imprint.html#authorized-oversight-agency",
-    "title": "Imprint and Disclaimer",
-    "section": "Authorized Oversight Agency",
-    "text": "Authorized Oversight Agency\nBavarian State Ministry for Science and Art\nSalvatorstraße 2\n80333 Munich\nInternet: https://www.stmwk.bayern.de"
-  },
-  {
-    "objectID": "footer/imprint.html#sales-tax-id-number-of-the-lmu",
-    "href": "footer/imprint.html#sales-tax-id-number-of-the-lmu",
-    "title": "Imprint and Disclaimer",
-    "section": "Sales Tax ID Number of the LMU",
-    "text": "Sales Tax ID Number of the LMU\nSales tax ID number pursuant to § 27 a Sales Tax Law:\nDE 811205325"
-  },
-  {
-    "objectID": "footer/imprint.html#responsible-for-content-according-to-18-para.-2-mstv",
-    "href": "footer/imprint.html#responsible-for-content-according-to-18-para.-2-mstv",
-    "title": "Imprint and Disclaimer",
-    "section": "Responsible for content according to § 18 para. 2 MStV",
-    "text": "Responsible for content according to § 18 para. 2 MStV\nLudwig-Maximilians-Universität München\nFelix Schönbrodt\nEmail: felix.schoenbrodt@psy.lmu.de"
-  },
-  {
-    "objectID": "footer/imprint.html#responsible-party-for-technical-implementation",
-    "href": "footer/imprint.html#responsible-party-for-technical-implementation",
-    "title": "Imprint and Disclaimer",
-    "section": "Responsible party for technical implementation",
-    "text": "Responsible party for technical implementation\nThe webmaster of the facility is responsible for technical implementation. Technical implementation is handled by the Content Management System Fiona by Infopark AG."
-  },
-  {
-    "objectID": "footer/imprint.html#statement-of-release",
-    "href": "footer/imprint.html#statement-of-release",
-    "title": "Imprint and Disclaimer",
-    "section": "Statement of Release",
-    "text": "Statement of Release\nThe information herein is correct to the best of our knowledge, however, error cannot be avoided with absolute certainty. Solely the specifications in the pertinent legal bases (laws, orders, statutes) are legally binding.\nWe cannot assume any liability for the particular currency, accuracy, completeness and availability of the provided information.\nWe are not liable for damages caused by the use of this internet offer. This exclusion of liability shall not apply if the regulations of § 839 BGB (liability for violation of official duty) are involved. We are not liable for any damages caused by call-up or downloading of data by damaged software or by the installation or use of software.\nThis exclusion of liability does not apply to information that falls within the scope of the Order (EU) 2016/679 of the European Parliament and of the Council dated 27 April 2016 (General Data Protection Regulation). The accuracy and currency of this information is guaranteed."
-  },
-  {
-    "objectID": "footer/imprint.html#disclaimer",
-    "href": "footer/imprint.html#disclaimer",
-    "title": "Imprint and Disclaimer",
-    "section": "Disclaimer",
-    "text": "Disclaimer\nThe information offered by the LMU contains cross-references (“links”) to other internet offers by the LMU or by external, third-parties. Basically the internet pages will open automatically in a new window.\nThrough this cross-reference, the LMU handles access for use of this content (§ 5 Telemedia Law). We are not responsible for this “foreign” content since we do not initiate the transmission of the information, have not selected the addressee of the transmitted information and also have not selected or changed the transmitted information.\nAn automatic, short-term interim saving of this “foreign information” by the LMU does not occur due to the selected call-up and linking method, so that the LMU does not thereby assume any responsibility for this foreign content.\nHowever, upon initial linking with these internet offers, the LMU has checked the foreign content to determine whether it may trigger a potential responsibility under civil or penal law. But we do not receive any automatic information about changes to the foreign internet offers and thus cannot constantly monitor their content for any changes. Therefore we also cannot assume any responsibility for them. Solely the particular merchant of the foreign internet offer is liable for illegal, erroneous or incomplete content, and in particular for damages which arise from the use or non-use of information by third parties. However, we endeavor to check the included links regularly with regard to these named criteria."
   }
 ]
